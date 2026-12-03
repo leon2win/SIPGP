@@ -1,0 +1,7137 @@
+{
+  "training_block_pct": [
+    10,
+    20
+  ],
+  "test_block_pct": 40,
+  "results": [
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.40654672663668173,
+      "recall": [
+        0.4866666666666667,
+        0.19333333333333333,
+        0.59
+      ],
+      "confusion": [
+        [
+          146,
+          78,
+          76
+        ],
+        [
+          87,
+          58,
+          155
+        ],
+        [
+          76,
+          47,
+          177
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.40654672663668173,
+      "recall": [
+        0.4866666666666667,
+        0.19333333333333333,
+        0.59
+      ],
+      "confusion": [
+        [
+          146,
+          78,
+          76
+        ],
+        [
+          87,
+          58,
+          155
+        ],
+        [
+          76,
+          47,
+          177
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.40654672663668173,
+      "recall": [
+        0.4866666666666667,
+        0.19333333333333333,
+        0.59
+      ],
+      "confusion": [
+        [
+          146,
+          78,
+          76
+        ],
+        [
+          87,
+          58,
+          155
+        ],
+        [
+          76,
+          47,
+          177
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.3988888888888889,
+      "macro_f1": 0.3917738799372479,
+      "recall": [
+        0.5466666666666666,
+        0.2833333333333333,
+        0.36666666666666664
+      ],
+      "confusion": [
+        [
+          164,
+          70,
+          66
+        ],
+        [
+          115,
+          85,
+          100
+        ],
+        [
+          115,
+          75,
+          110
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.44333333333333336,
+      "macro_f1": 0.4353830412518378,
+      "recall": [
+        0.5066666666666667,
+        0.27,
+        0.5533333333333333
+      ],
+      "confusion": [
+        [
+          152,
+          70,
+          78
+        ],
+        [
+          66,
+          81,
+          153
+        ],
+        [
+          77,
+          57,
+          166
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.37,
+      "macro_f1": 0.3574549000564214,
+      "recall": [
+        0.5666666666666667,
+        0.31333333333333335,
+        0.23
+      ],
+      "confusion": [
+        [
+          170,
+          57,
+          73
+        ],
+        [
+          133,
+          94,
+          73
+        ],
+        [
+          136,
+          95,
+          69
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.4020187368076995,
+      "recall": [
+        0.5,
+        0.29333333333333333,
+        0.4266666666666667
+      ],
+      "confusion": [
+        [
+          150,
+          81,
+          69
+        ],
+        [
+          103,
+          88,
+          109
+        ],
+        [
+          118,
+          54,
+          128
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.44555555555555554,
+      "macro_f1": 0.43382278035324884,
+      "recall": [
+        0.47333333333333333,
+        0.25333333333333335,
+        0.61
+      ],
+      "confusion": [
+        [
+          142,
+          80,
+          78
+        ],
+        [
+          71,
+          76,
+          153
+        ],
+        [
+          72,
+          45,
+          183
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.3888888888888889,
+      "macro_f1": 0.3802214445058431,
+      "recall": [
+        0.56,
+        0.33,
+        0.27666666666666667
+      ],
+      "confusion": [
+        [
+          168,
+          66,
+          66
+        ],
+        [
+          116,
+          99,
+          85
+        ],
+        [
+          148,
+          69,
+          83
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.37,
+      "macro_f1": 0.364746888331794,
+      "recall": [
+        0.48,
+        0.26,
+        0.37
+      ],
+      "confusion": [
+        [
+          144,
+          88,
+          68
+        ],
+        [
+          118,
+          78,
+          104
+        ],
+        [
+          127,
+          62,
+          111
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.42444444444444446,
+      "macro_f1": 0.4127768293754886,
+      "recall": [
+        0.44333333333333336,
+        0.23666666666666666,
+        0.5933333333333334
+      ],
+      "confusion": [
+        [
+          133,
+          90,
+          77
+        ],
+        [
+          79,
+          71,
+          150
+        ],
+        [
+          72,
+          50,
+          178
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.3622222222222222,
+      "macro_f1": 0.3529336792596432,
+      "recall": [
+        0.5333333333333333,
+        0.2866666666666667,
+        0.26666666666666666
+      ],
+      "confusion": [
+        [
+          160,
+          82,
+          58
+        ],
+        [
+          133,
+          86,
+          81
+        ],
+        [
+          137,
+          83,
+          80
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.4,
+      "macro_f1": 0.3920063405797101,
+      "recall": [
+        0.52,
+        0.24666666666666667,
+        0.43333333333333335
+      ],
+      "confusion": [
+        [
+          156,
+          80,
+          64
+        ],
+        [
+          122,
+          74,
+          104
+        ],
+        [
+          112,
+          58,
+          130
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.44666666666666666,
+      "macro_f1": 0.4353227015529096,
+      "recall": [
+        0.5,
+        0.25,
+        0.59
+      ],
+      "confusion": [
+        [
+          150,
+          73,
+          77
+        ],
+        [
+          81,
+          75,
+          144
+        ],
+        [
+          69,
+          54,
+          177
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.37666666666666665,
+      "macro_f1": 0.3672592418412169,
+      "recall": [
+        0.5533333333333333,
+        0.28,
+        0.2966666666666667
+      ],
+      "confusion": [
+        [
+          166,
+          75,
+          59
+        ],
+        [
+          141,
+          84,
+          75
+        ],
+        [
+          137,
+          74,
+          89
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.40177198608789916,
+      "recall": [
+        0.5133333333333333,
+        0.2966666666666667,
+        0.41
+      ],
+      "confusion": [
+        [
+          154,
+          82,
+          64
+        ],
+        [
+          98,
+          89,
+          113
+        ],
+        [
+          124,
+          53,
+          123
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.42585992682454377,
+      "recall": [
+        0.4766666666666667,
+        0.24333333333333335,
+        0.59
+      ],
+      "confusion": [
+        [
+          143,
+          73,
+          84
+        ],
+        [
+          62,
+          73,
+          165
+        ],
+        [
+          70,
+          53,
+          177
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.38555555555555554,
+      "macro_f1": 0.37714443534224323,
+      "recall": [
+        0.5533333333333333,
+        0.2966666666666667,
+        0.30666666666666664
+      ],
+      "confusion": [
+        [
+          166,
+          68,
+          66
+        ],
+        [
+          133,
+          89,
+          78
+        ],
+        [
+          134,
+          74,
+          92
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.37444444444444447,
+      "macro_f1": 0.36506306344754225,
+      "recall": [
+        0.48,
+        0.2,
+        0.44333333333333336
+      ],
+      "confusion": [
+        [
+          144,
+          82,
+          74
+        ],
+        [
+          70,
+          60,
+          170
+        ],
+        [
+          109,
+          58,
+          133
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.37444444444444447,
+      "macro_f1": 0.36506306344754225,
+      "recall": [
+        0.48,
+        0.2,
+        0.44333333333333336
+      ],
+      "confusion": [
+        [
+          144,
+          82,
+          74
+        ],
+        [
+          70,
+          60,
+          170
+        ],
+        [
+          109,
+          58,
+          133
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.37444444444444447,
+      "macro_f1": 0.36506306344754225,
+      "recall": [
+        0.48,
+        0.2,
+        0.44333333333333336
+      ],
+      "confusion": [
+        [
+          144,
+          82,
+          74
+        ],
+        [
+          70,
+          60,
+          170
+        ],
+        [
+          109,
+          58,
+          133
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.36777777777777776,
+      "macro_f1": 0.3547485880294073,
+      "recall": [
+        0.5433333333333333,
+        0.2,
+        0.36
+      ],
+      "confusion": [
+        [
+          163,
+          76,
+          61
+        ],
+        [
+          103,
+          60,
+          137
+        ],
+        [
+          139,
+          53,
+          108
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.4,
+      "macro_f1": 0.39212505469344244,
+      "recall": [
+        0.48333333333333334,
+        0.23333333333333334,
+        0.48333333333333334
+      ],
+      "confusion": [
+        [
+          145,
+          74,
+          81
+        ],
+        [
+          61,
+          70,
+          169
+        ],
+        [
+          100,
+          55,
+          145
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.3522222222222222,
+      "macro_f1": 0.33877506960858694,
+      "recall": [
+        0.5533333333333333,
+        0.22333333333333333,
+        0.28
+      ],
+      "confusion": [
+        [
+          166,
+          81,
+          53
+        ],
+        [
+          129,
+          67,
+          104
+        ],
+        [
+          157,
+          59,
+          84
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.3522222222222222,
+      "macro_f1": 0.33910913111330204,
+      "recall": [
+        0.5433333333333333,
+        0.21,
+        0.30333333333333334
+      ],
+      "confusion": [
+        [
+          163,
+          63,
+          74
+        ],
+        [
+          119,
+          63,
+          118
+        ],
+        [
+          150,
+          59,
+          91
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.4011111111111111,
+      "macro_f1": 0.39370455252808195,
+      "recall": [
+        0.49,
+        0.24,
+        0.47333333333333333
+      ],
+      "confusion": [
+        [
+          147,
+          71,
+          82
+        ],
+        [
+          59,
+          72,
+          169
+        ],
+        [
+          106,
+          52,
+          142
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.3611111111111111,
+      "macro_f1": 0.3463180603774663,
+      "recall": [
+        0.58,
+        0.26,
+        0.24333333333333335
+      ],
+      "confusion": [
+        [
+          174,
+          61,
+          65
+        ],
+        [
+          135,
+          78,
+          87
+        ],
+        [
+          161,
+          66,
+          73
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.36666666666666664,
+      "macro_f1": 0.3589732960119319,
+      "recall": [
+        0.4766666666666667,
+        0.23,
+        0.3933333333333333
+      ],
+      "confusion": [
+        [
+          143,
+          75,
+          82
+        ],
+        [
+          101,
+          69,
+          130
+        ],
+        [
+          134,
+          48,
+          118
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.3655555555555556,
+      "macro_f1": 0.3580595874713522,
+      "recall": [
+        0.44333333333333336,
+        0.21333333333333335,
+        0.44
+      ],
+      "confusion": [
+        [
+          133,
+          76,
+          91
+        ],
+        [
+          66,
+          64,
+          170
+        ],
+        [
+          113,
+          55,
+          132
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.35444444444444445,
+      "macro_f1": 0.3467886859800388,
+      "recall": [
+        0.51,
+        0.2866666666666667,
+        0.26666666666666666
+      ],
+      "confusion": [
+        [
+          153,
+          75,
+          72
+        ],
+        [
+          123,
+          86,
+          91
+        ],
+        [
+          157,
+          63,
+          80
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.37333333333333335,
+      "macro_f1": 0.36415821117632,
+      "recall": [
+        0.5366666666666666,
+        0.24,
+        0.3433333333333333
+      ],
+      "confusion": [
+        [
+          161,
+          60,
+          79
+        ],
+        [
+          90,
+          72,
+          138
+        ],
+        [
+          144,
+          53,
+          103
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.4033333333333333,
+      "macro_f1": 0.3952972396398307,
+      "recall": [
+        0.49333333333333335,
+        0.23333333333333334,
+        0.48333333333333334
+      ],
+      "confusion": [
+        [
+          148,
+          67,
+          85
+        ],
+        [
+          59,
+          70,
+          171
+        ],
+        [
+          100,
+          55,
+          145
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.37555555555555553,
+      "macro_f1": 0.36286178004568975,
+      "recall": [
+        0.5866666666666667,
+        0.2733333333333333,
+        0.26666666666666666
+      ],
+      "confusion": [
+        [
+          176,
+          54,
+          70
+        ],
+        [
+          116,
+          82,
+          102
+        ],
+        [
+          160,
+          60,
+          80
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.36,
+      "macro_f1": 0.3541190718495481,
+      "recall": [
+        0.47333333333333333,
+        0.25,
+        0.3566666666666667
+      ],
+      "confusion": [
+        [
+          142,
+          82,
+          76
+        ],
+        [
+          102,
+          75,
+          123
+        ],
+        [
+          150,
+          43,
+          107
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.39,
+      "macro_f1": 0.3863347053394462,
+      "recall": [
+        0.43666666666666665,
+        0.2733333333333333,
+        0.46
+      ],
+      "confusion": [
+        [
+          131,
+          80,
+          89
+        ],
+        [
+          56,
+          82,
+          162
+        ],
+        [
+          106,
+          56,
+          138
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.3322222222222222,
+      "macro_f1": 0.320971156696879,
+      "recall": [
+        0.5166666666666667,
+        0.25333333333333335,
+        0.22666666666666666
+      ],
+      "confusion": [
+        [
+          155,
+          77,
+          68
+        ],
+        [
+          127,
+          76,
+          97
+        ],
+        [
+          179,
+          53,
+          68
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.47888888888888886,
+      "macro_f1": 0.47850862714550574,
+      "recall": [
+        0.56,
+        0.36333333333333334,
+        0.5133333333333333
+      ],
+      "confusion": [
+        [
+          168,
+          121,
+          11
+        ],
+        [
+          80,
+          109,
+          111
+        ],
+        [
+          80,
+          66,
+          154
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.47888888888888886,
+      "macro_f1": 0.47850862714550574,
+      "recall": [
+        0.56,
+        0.36333333333333334,
+        0.5133333333333333
+      ],
+      "confusion": [
+        [
+          168,
+          121,
+          11
+        ],
+        [
+          80,
+          109,
+          111
+        ],
+        [
+          80,
+          66,
+          154
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.47888888888888886,
+      "macro_f1": 0.47850862714550574,
+      "recall": [
+        0.56,
+        0.36333333333333334,
+        0.5133333333333333
+      ],
+      "confusion": [
+        [
+          168,
+          121,
+          11
+        ],
+        [
+          80,
+          109,
+          111
+        ],
+        [
+          80,
+          66,
+          154
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.46444444444444444,
+      "macro_f1": 0.44847869945976077,
+      "recall": [
+        0.7133333333333334,
+        0.38666666666666666,
+        0.29333333333333333
+      ],
+      "confusion": [
+        [
+          214,
+          62,
+          24
+        ],
+        [
+          94,
+          116,
+          90
+        ],
+        [
+          121,
+          91,
+          88
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.5066666666666667,
+      "macro_f1": 0.5048231882147601,
+      "recall": [
+        0.62,
+        0.36333333333333334,
+        0.5366666666666666
+      ],
+      "confusion": [
+        [
+          186,
+          95,
+          19
+        ],
+        [
+          49,
+          109,
+          142
+        ],
+        [
+          66,
+          73,
+          161
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.3888888888888889,
+      "macro_f1": 0.35047275704670683,
+      "recall": [
+        0.73,
+        0.2966666666666667,
+        0.14
+      ],
+      "confusion": [
+        [
+          219,
+          64,
+          17
+        ],
+        [
+          149,
+          89,
+          62
+        ],
+        [
+          163,
+          95,
+          42
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.420378977410732,
+      "recall": [
+        0.6666666666666666,
+        0.38666666666666666,
+        0.25666666666666665
+      ],
+      "confusion": [
+        [
+          200,
+          82,
+          18
+        ],
+        [
+          108,
+          116,
+          76
+        ],
+        [
+          137,
+          86,
+          77
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.5,
+      "macro_f1": 0.4996495519748288,
+      "recall": [
+        0.5433333333333333,
+        0.38,
+        0.5766666666666667
+      ],
+      "confusion": [
+        [
+          163,
+          118,
+          19
+        ],
+        [
+          52,
+          114,
+          134
+        ],
+        [
+          64,
+          63,
+          173
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.38,
+      "macro_f1": 0.3379872508443937,
+      "recall": [
+        0.71,
+        0.32,
+        0.11
+      ],
+      "confusion": [
+        [
+          213,
+          74,
+          13
+        ],
+        [
+          158,
+          96,
+          46
+        ],
+        [
+          187,
+          80,
+          33
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.4388888888888889,
+      "macro_f1": 0.42938615690853266,
+      "recall": [
+        0.6233333333333333,
+        0.38333333333333336,
+        0.31
+      ],
+      "confusion": [
+        [
+          187,
+          92,
+          21
+        ],
+        [
+          102,
+          115,
+          83
+        ],
+        [
+          132,
+          75,
+          93
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.4866666666666667,
+      "macro_f1": 0.48740912687710597,
+      "recall": [
+        0.54,
+        0.3933333333333333,
+        0.5266666666666666
+      ],
+      "confusion": [
+        [
+          162,
+          120,
+          18
+        ],
+        [
+          56,
+          118,
+          126
+        ],
+        [
+          72,
+          70,
+          158
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.3655555555555556,
+      "macro_f1": 0.32990425339286583,
+      "recall": [
+        0.6766666666666666,
+        0.29333333333333333,
+        0.12666666666666668
+      ],
+      "confusion": [
+        [
+          203,
+          78,
+          19
+        ],
+        [
+          152,
+          88,
+          60
+        ],
+        [
+          185,
+          77,
+          38
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.45111111111111113,
+      "macro_f1": 0.43585471224767414,
+      "recall": [
+        0.69,
+        0.37333333333333335,
+        0.29
+      ],
+      "confusion": [
+        [
+          207,
+          78,
+          15
+        ],
+        [
+          106,
+          112,
+          82
+        ],
+        [
+          131,
+          82,
+          87
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.49777777777777776,
+      "macro_f1": 0.49651866461323796,
+      "recall": [
+        0.5866666666666667,
+        0.36666666666666664,
+        0.54
+      ],
+      "confusion": [
+        [
+          176,
+          103,
+          21
+        ],
+        [
+          61,
+          110,
+          129
+        ],
+        [
+          65,
+          73,
+          162
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.38,
+      "macro_f1": 0.3402254835429743,
+      "recall": [
+        0.7066666666666667,
+        0.31333333333333335,
+        0.12
+      ],
+      "confusion": [
+        [
+          212,
+          78,
+          10
+        ],
+        [
+          151,
+          94,
+          55
+        ],
+        [
+          182,
+          82,
+          36
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.45555555555555555,
+      "macro_f1": 0.4394265057931299,
+      "recall": [
+        0.69,
+        0.4033333333333333,
+        0.2733333333333333
+      ],
+      "confusion": [
+        [
+          207,
+          82,
+          11
+        ],
+        [
+          102,
+          121,
+          77
+        ],
+        [
+          137,
+          81,
+          82
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.49777777777777776,
+      "macro_f1": 0.4975912769158041,
+      "recall": [
+        0.5833333333333334,
+        0.37666666666666665,
+        0.5333333333333333
+      ],
+      "confusion": [
+        [
+          175,
+          104,
+          21
+        ],
+        [
+          44,
+          113,
+          143
+        ],
+        [
+          68,
+          72,
+          160
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.3844444444444444,
+      "macro_f1": 0.3384507467339381,
+      "recall": [
+        0.7333333333333333,
+        0.31666666666666665,
+        0.10333333333333333
+      ],
+      "confusion": [
+        [
+          220,
+          75,
+          5
+        ],
+        [
+          154,
+          95,
+          51
+        ],
+        [
+          183,
+          86,
+          31
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.39915339074647044,
+      "recall": [
+        0.59,
+        0.3933333333333333,
+        0.24333333333333335
+      ],
+      "confusion": [
+        [
+          177,
+          113,
+          10
+        ],
+        [
+          42,
+          118,
+          140
+        ],
+        [
+          144,
+          83,
+          73
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.39915339074647044,
+      "recall": [
+        0.59,
+        0.3933333333333333,
+        0.24333333333333335
+      ],
+      "confusion": [
+        [
+          177,
+          113,
+          10
+        ],
+        [
+          42,
+          118,
+          140
+        ],
+        [
+          144,
+          83,
+          73
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.39915339074647044,
+      "recall": [
+        0.59,
+        0.3933333333333333,
+        0.24333333333333335
+      ],
+      "confusion": [
+        [
+          177,
+          113,
+          10
+        ],
+        [
+          42,
+          118,
+          140
+        ],
+        [
+          144,
+          83,
+          73
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.3877777777777778,
+      "macro_f1": 0.3577441377642727,
+      "recall": [
+        0.6866666666666666,
+        0.32666666666666666,
+        0.15
+      ],
+      "confusion": [
+        [
+          206,
+          82,
+          12
+        ],
+        [
+          101,
+          98,
+          101
+        ],
+        [
+          178,
+          77,
+          45
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.4388888888888889,
+      "macro_f1": 0.4365276462761843,
+      "recall": [
+        0.5666666666666667,
+        0.3933333333333333,
+        0.3566666666666667
+      ],
+      "confusion": [
+        [
+          170,
+          113,
+          17
+        ],
+        [
+          39,
+          118,
+          143
+        ],
+        [
+          116,
+          77,
+          107
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.35444444444444445,
+      "macro_f1": 0.307640766987568,
+      "recall": [
+        0.6933333333333334,
+        0.29,
+        0.08
+      ],
+      "confusion": [
+        [
+          208,
+          81,
+          11
+        ],
+        [
+          162,
+          87,
+          51
+        ],
+        [
+          210,
+          66,
+          24
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.4111111111111111,
+      "macro_f1": 0.38126991884768663,
+      "recall": [
+        0.7333333333333333,
+        0.3233333333333333,
+        0.17666666666666667
+      ],
+      "confusion": [
+        [
+          220,
+          66,
+          14
+        ],
+        [
+          90,
+          97,
+          113
+        ],
+        [
+          183,
+          64,
+          53
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.44666666666666666,
+      "macro_f1": 0.4415803146518435,
+      "recall": [
+        0.6166666666666667,
+        0.38333333333333336,
+        0.34
+      ],
+      "confusion": [
+        [
+          185,
+          102,
+          13
+        ],
+        [
+          42,
+          115,
+          143
+        ],
+        [
+          117,
+          81,
+          102
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.37222222222222223,
+      "macro_f1": 0.3240573760396739,
+      "recall": [
+        0.75,
+        0.26666666666666666,
+        0.1
+      ],
+      "confusion": [
+        [
+          225,
+          61,
+          14
+        ],
+        [
+          153,
+          80,
+          67
+        ],
+        [
+          211,
+          59,
+          30
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.3933333333333333,
+      "macro_f1": 0.36174037873060444,
+      "recall": [
+        0.69,
+        0.35,
+        0.14
+      ],
+      "confusion": [
+        [
+          207,
+          83,
+          10
+        ],
+        [
+          99,
+          105,
+          96
+        ],
+        [
+          182,
+          76,
+          42
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.41322414907320565,
+      "recall": [
+        0.5566666666666666,
+        0.36,
+        0.3333333333333333
+      ],
+      "confusion": [
+        [
+          167,
+          106,
+          27
+        ],
+        [
+          47,
+          108,
+          145
+        ],
+        [
+          122,
+          78,
+          100
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.3566666666666667,
+      "macro_f1": 0.3094439904631289,
+      "recall": [
+        0.7033333333333334,
+        0.29,
+        0.07666666666666666
+      ],
+      "confusion": [
+        [
+          211,
+          79,
+          10
+        ],
+        [
+          145,
+          87,
+          68
+        ],
+        [
+          207,
+          70,
+          23
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.40555555555555556,
+      "macro_f1": 0.3655363776485798,
+      "recall": [
+        0.7466666666666667,
+        0.36333333333333334,
+        0.10666666666666667
+      ],
+      "confusion": [
+        [
+          224,
+          63,
+          13
+        ],
+        [
+          91,
+          109,
+          100
+        ],
+        [
+          182,
+          86,
+          32
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.46444444444444444,
+      "macro_f1": 0.46054051881297897,
+      "recall": [
+        0.6,
+        0.43333333333333335,
+        0.36
+      ],
+      "confusion": [
+        [
+          180,
+          104,
+          16
+        ],
+        [
+          38,
+          130,
+          132
+        ],
+        [
+          121,
+          71,
+          108
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.35555555555555557,
+      "macro_f1": 0.2971143204833196,
+      "recall": [
+        0.7266666666666667,
+        0.3,
+        0.04
+      ],
+      "confusion": [
+        [
+          218,
+          71,
+          11
+        ],
+        [
+          155,
+          90,
+          55
+        ],
+        [
+          212,
+          76,
+          12
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.3696327305971589,
+      "recall": [
+        0.6633333333333333,
+        0.37666666666666665,
+        0.15
+      ],
+      "confusion": [
+        [
+          199,
+          78,
+          23
+        ],
+        [
+          97,
+          113,
+          90
+        ],
+        [
+          184,
+          71,
+          45
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.43555555555555553,
+      "macro_f1": 0.43225217642816266,
+      "recall": [
+        0.5533333333333333,
+        0.44,
+        0.31333333333333335
+      ],
+      "confusion": [
+        [
+          166,
+          112,
+          22
+        ],
+        [
+          34,
+          132,
+          134
+        ],
+        [
+          118,
+          88,
+          94
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.34555555555555556,
+      "macro_f1": 0.29789010465954446,
+      "recall": [
+        0.6833333333333333,
+        0.29,
+        0.06333333333333334
+      ],
+      "confusion": [
+        [
+          205,
+          78,
+          17
+        ],
+        [
+          151,
+          87,
+          62
+        ],
+        [
+          212,
+          69,
+          19
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.3962555747683681,
+      "recall": [
+        0.6166666666666667,
+        0.21333333333333335,
+        0.39666666666666667
+      ],
+      "confusion": [
+        [
+          185,
+          22,
+          93
+        ],
+        [
+          77,
+          64,
+          159
+        ],
+        [
+          96,
+          85,
+          119
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.3962555747683681,
+      "recall": [
+        0.6166666666666667,
+        0.21333333333333335,
+        0.39666666666666667
+      ],
+      "confusion": [
+        [
+          185,
+          22,
+          93
+        ],
+        [
+          77,
+          64,
+          159
+        ],
+        [
+          96,
+          85,
+          119
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.3962555747683681,
+      "recall": [
+        0.6166666666666667,
+        0.21333333333333335,
+        0.39666666666666667
+      ],
+      "confusion": [
+        [
+          185,
+          22,
+          93
+        ],
+        [
+          77,
+          64,
+          159
+        ],
+        [
+          96,
+          85,
+          119
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.3788888888888889,
+      "macro_f1": 0.3698369615477605,
+      "recall": [
+        0.5833333333333334,
+        0.27666666666666667,
+        0.27666666666666667
+      ],
+      "confusion": [
+        [
+          175,
+          32,
+          93
+        ],
+        [
+          91,
+          83,
+          126
+        ],
+        [
+          127,
+          90,
+          83
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.3877777777777778,
+      "macro_f1": 0.3827286470143612,
+      "recall": [
+        0.5166666666666667,
+        0.25,
+        0.39666666666666667
+      ],
+      "confusion": [
+        [
+          155,
+          37,
+          108
+        ],
+        [
+          72,
+          75,
+          153
+        ],
+        [
+          103,
+          78,
+          119
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.38,
+      "macro_f1": 0.36076685870930764,
+      "recall": [
+        0.65,
+        0.2866666666666667,
+        0.20333333333333334
+      ],
+      "confusion": [
+        [
+          195,
+          28,
+          77
+        ],
+        [
+          115,
+          86,
+          99
+        ],
+        [
+          147,
+          92,
+          61
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.43333333333333335,
+      "macro_f1": 0.4255005999712616,
+      "recall": [
+        0.62,
+        0.2966666666666667,
+        0.38333333333333336
+      ],
+      "confusion": [
+        [
+          186,
+          22,
+          92
+        ],
+        [
+          81,
+          89,
+          130
+        ],
+        [
+          120,
+          65,
+          115
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.41555555555555557,
+      "macro_f1": 0.41223102506897386,
+      "recall": [
+        0.5366666666666666,
+        0.3,
+        0.41
+      ],
+      "confusion": [
+        [
+          161,
+          36,
+          103
+        ],
+        [
+          73,
+          90,
+          137
+        ],
+        [
+          101,
+          76,
+          123
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.44222222222222224,
+      "macro_f1": 0.42742646846504023,
+      "recall": [
+        0.6966666666666667,
+        0.31333333333333335,
+        0.31666666666666665
+      ],
+      "confusion": [
+        [
+          209,
+          20,
+          71
+        ],
+        [
+          104,
+          94,
+          102
+        ],
+        [
+          142,
+          63,
+          95
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.39,
+      "macro_f1": 0.3821500758591107,
+      "recall": [
+        0.5766666666666667,
+        0.27666666666666667,
+        0.31666666666666665
+      ],
+      "confusion": [
+        [
+          173,
+          34,
+          93
+        ],
+        [
+          89,
+          83,
+          128
+        ],
+        [
+          120,
+          85,
+          95
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.39222222222222225,
+      "macro_f1": 0.38952587814253636,
+      "recall": [
+        0.51,
+        0.27666666666666667,
+        0.39
+      ],
+      "confusion": [
+        [
+          153,
+          43,
+          104
+        ],
+        [
+          70,
+          83,
+          147
+        ],
+        [
+          94,
+          89,
+          117
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.39444444444444443,
+      "macro_f1": 0.374792200120122,
+      "recall": [
+        0.6666666666666666,
+        0.24666666666666667,
+        0.27
+      ],
+      "confusion": [
+        [
+          200,
+          31,
+          69
+        ],
+        [
+          117,
+          74,
+          109
+        ],
+        [
+          135,
+          84,
+          81
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.40555555555555556,
+      "macro_f1": 0.39285375458326777,
+      "recall": [
+        0.6266666666666667,
+        0.25,
+        0.34
+      ],
+      "confusion": [
+        [
+          188,
+          23,
+          89
+        ],
+        [
+          96,
+          75,
+          129
+        ],
+        [
+          117,
+          81,
+          102
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.39111111111111113,
+      "macro_f1": 0.38451405541182426,
+      "recall": [
+        0.5366666666666666,
+        0.24333333333333335,
+        0.3933333333333333
+      ],
+      "confusion": [
+        [
+          161,
+          36,
+          103
+        ],
+        [
+          80,
+          73,
+          147
+        ],
+        [
+          97,
+          85,
+          118
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.4122222222222222,
+      "macro_f1": 0.39266136308708943,
+      "recall": [
+        0.6866666666666666,
+        0.25666666666666665,
+        0.29333333333333333
+      ],
+      "confusion": [
+        [
+          206,
+          24,
+          70
+        ],
+        [
+          115,
+          77,
+          108
+        ],
+        [
+          138,
+          74,
+          88
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.41,
+      "macro_f1": 0.40196518858434843,
+      "recall": [
+        0.6133333333333333,
+        0.27666666666666667,
+        0.34
+      ],
+      "confusion": [
+        [
+          184,
+          26,
+          90
+        ],
+        [
+          70,
+          83,
+          147
+        ],
+        [
+          122,
+          76,
+          102
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.3933333333333333,
+      "macro_f1": 0.3884335470761204,
+      "recall": [
+        0.5166666666666667,
+        0.25,
+        0.41333333333333333
+      ],
+      "confusion": [
+        [
+          155,
+          37,
+          108
+        ],
+        [
+          66,
+          75,
+          159
+        ],
+        [
+          101,
+          75,
+          124
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.416631311363962,
+      "recall": [
+        0.7266666666666667,
+        0.26666666666666666,
+        0.31666666666666665
+      ],
+      "confusion": [
+        [
+          218,
+          18,
+          64
+        ],
+        [
+          97,
+          80,
+          123
+        ],
+        [
+          131,
+          74,
+          95
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.4077777777777778,
+      "macro_f1": 0.40553929973457503,
+      "recall": [
+        0.5666666666666667,
+        0.25666666666666665,
+        0.4
+      ],
+      "confusion": [
+        [
+          170,
+          26,
+          104
+        ],
+        [
+          25,
+          77,
+          198
+        ],
+        [
+          128,
+          52,
+          120
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.4077777777777778,
+      "macro_f1": 0.40553929973457503,
+      "recall": [
+        0.5666666666666667,
+        0.25666666666666665,
+        0.4
+      ],
+      "confusion": [
+        [
+          170,
+          26,
+          104
+        ],
+        [
+          25,
+          77,
+          198
+        ],
+        [
+          128,
+          52,
+          120
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.4077777777777778,
+      "macro_f1": 0.40553929973457503,
+      "recall": [
+        0.5666666666666667,
+        0.25666666666666665,
+        0.4
+      ],
+      "confusion": [
+        [
+          170,
+          26,
+          104
+        ],
+        [
+          25,
+          77,
+          198
+        ],
+        [
+          128,
+          52,
+          120
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.39222222222222225,
+      "macro_f1": 0.3806993838512677,
+      "recall": [
+        0.61,
+        0.23666666666666666,
+        0.33
+      ],
+      "confusion": [
+        [
+          183,
+          29,
+          88
+        ],
+        [
+          72,
+          71,
+          157
+        ],
+        [
+          140,
+          61,
+          99
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.3788888888888889,
+      "macro_f1": 0.3722838449983526,
+      "recall": [
+        0.53,
+        0.23,
+        0.37666666666666665
+      ],
+      "confusion": [
+        [
+          159,
+          29,
+          112
+        ],
+        [
+          65,
+          69,
+          166
+        ],
+        [
+          127,
+          60,
+          113
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.4011111111111111,
+      "macro_f1": 0.3816552661114065,
+      "recall": [
+        0.68,
+        0.23666666666666666,
+        0.2866666666666667
+      ],
+      "confusion": [
+        [
+          204,
+          27,
+          69
+        ],
+        [
+          90,
+          71,
+          139
+        ],
+        [
+          156,
+          58,
+          86
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.38254131591435464,
+      "recall": [
+        0.63,
+        0.24,
+        0.32
+      ],
+      "confusion": [
+        [
+          189,
+          23,
+          88
+        ],
+        [
+          92,
+          72,
+          136
+        ],
+        [
+          156,
+          48,
+          96
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.3788888888888889,
+      "macro_f1": 0.3687381499146205,
+      "recall": [
+        0.55,
+        0.21333333333333335,
+        0.37333333333333335
+      ],
+      "confusion": [
+        [
+          165,
+          39,
+          96
+        ],
+        [
+          69,
+          64,
+          167
+        ],
+        [
+          132,
+          56,
+          112
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.3863239045936266,
+      "recall": [
+        0.69,
+        0.24333333333333335,
+        0.2866666666666667
+      ],
+      "confusion": [
+        [
+          207,
+          19,
+          74
+        ],
+        [
+          108,
+          73,
+          119
+        ],
+        [
+          166,
+          48,
+          86
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.40444444444444444,
+      "macro_f1": 0.3993353107346033,
+      "recall": [
+        0.5933333333333334,
+        0.29,
+        0.33
+      ],
+      "confusion": [
+        [
+          178,
+          20,
+          102
+        ],
+        [
+          68,
+          87,
+          145
+        ],
+        [
+          151,
+          50,
+          99
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.37777777777777777,
+      "macro_f1": 0.37433122222150833,
+      "recall": [
+        0.48333333333333334,
+        0.26,
+        0.39
+      ],
+      "confusion": [
+        [
+          145,
+          38,
+          117
+        ],
+        [
+          72,
+          78,
+          150
+        ],
+        [
+          132,
+          51,
+          117
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.40953901150840627,
+      "recall": [
+        0.6833333333333333,
+        0.31,
+        0.27666666666666667
+      ],
+      "confusion": [
+        [
+          205,
+          20,
+          75
+        ],
+        [
+          91,
+          93,
+          116
+        ],
+        [
+          169,
+          48,
+          83
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.41033781574891454,
+      "recall": [
+        0.6433333333333333,
+        0.24666666666666667,
+        0.38
+      ],
+      "confusion": [
+        [
+          193,
+          18,
+          89
+        ],
+        [
+          79,
+          74,
+          147
+        ],
+        [
+          147,
+          39,
+          114
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.3974016889877563,
+      "recall": [
+        0.5766666666666667,
+        0.24333333333333335,
+        0.4
+      ],
+      "confusion": [
+        [
+          173,
+          38,
+          89
+        ],
+        [
+          69,
+          73,
+          158
+        ],
+        [
+          122,
+          58,
+          120
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.42,
+      "macro_f1": 0.4001228728569804,
+      "recall": [
+        0.7066666666666667,
+        0.24666666666666667,
+        0.30666666666666664
+      ],
+      "confusion": [
+        [
+          212,
+          14,
+          74
+        ],
+        [
+          99,
+          74,
+          127
+        ],
+        [
+          168,
+          40,
+          92
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.3844444444444444,
+      "macro_f1": 0.37565683986225595,
+      "recall": [
+        0.5933333333333334,
+        0.25666666666666665,
+        0.30333333333333334
+      ],
+      "confusion": [
+        [
+          178,
+          30,
+          92
+        ],
+        [
+          73,
+          77,
+          150
+        ],
+        [
+          174,
+          35,
+          91
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.3933333333333333,
+      "macro_f1": 0.3853995803246071,
+      "recall": [
+        0.5166666666666667,
+        0.23333333333333334,
+        0.43
+      ],
+      "confusion": [
+        [
+          155,
+          40,
+          105
+        ],
+        [
+          66,
+          70,
+          164
+        ],
+        [
+          131,
+          40,
+          129
+        ]
+      ]
+    },
+    {
+      "fold": 0,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.38333333333333336,
+      "macro_f1": 0.3669083136222311,
+      "recall": [
+        0.6433333333333333,
+        0.25,
+        0.25666666666666665
+      ],
+      "confusion": [
+        [
+          193,
+          34,
+          73
+        ],
+        [
+          93,
+          75,
+          132
+        ],
+        [
+          184,
+          39,
+          77
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.3478293497587932,
+      "recall": [
+        0.41,
+        0.06,
+        0.72
+      ],
+      "confusion": [
+        [
+          82,
+          48,
+          70
+        ],
+        [
+          62,
+          12,
+          126
+        ],
+        [
+          45,
+          11,
+          144
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.3478293497587932,
+      "recall": [
+        0.41,
+        0.06,
+        0.72
+      ],
+      "confusion": [
+        [
+          82,
+          48,
+          70
+        ],
+        [
+          62,
+          12,
+          126
+        ],
+        [
+          45,
+          11,
+          144
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.3478293497587932,
+      "recall": [
+        0.41,
+        0.06,
+        0.72
+      ],
+      "confusion": [
+        [
+          82,
+          48,
+          70
+        ],
+        [
+          62,
+          12,
+          126
+        ],
+        [
+          45,
+          11,
+          144
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.305,
+      "macro_f1": 0.30243161997499496,
+      "recall": [
+        0.385,
+        0.29,
+        0.24
+      ],
+      "confusion": [
+        [
+          77,
+          86,
+          37
+        ],
+        [
+          88,
+          58,
+          54
+        ],
+        [
+          92,
+          60,
+          48
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.33166666666666667,
+      "macro_f1": 0.30140729912021397,
+      "recall": [
+        0.3,
+        0.09,
+        0.605
+      ],
+      "confusion": [
+        [
+          60,
+          71,
+          69
+        ],
+        [
+          65,
+          18,
+          117
+        ],
+        [
+          64,
+          15,
+          121
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.31666666666666665,
+      "macro_f1": 0.2954551737646634,
+      "recall": [
+        0.4,
+        0.44,
+        0.11
+      ],
+      "confusion": [
+        [
+          80,
+          93,
+          27
+        ],
+        [
+          85,
+          88,
+          27
+        ],
+        [
+          81,
+          97,
+          22
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.2966666666666667,
+      "macro_f1": 0.29428653640639707,
+      "recall": [
+        0.335,
+        0.335,
+        0.22
+      ],
+      "confusion": [
+        [
+          67,
+          87,
+          46
+        ],
+        [
+          82,
+          67,
+          51
+        ],
+        [
+          96,
+          60,
+          44
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.33,
+      "macro_f1": 0.2997738177933946,
+      "recall": [
+        0.285,
+        0.095,
+        0.61
+      ],
+      "confusion": [
+        [
+          57,
+          66,
+          77
+        ],
+        [
+          73,
+          19,
+          108
+        ],
+        [
+          59,
+          19,
+          122
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.30666666666666664,
+      "macro_f1": 0.28053310592993136,
+      "recall": [
+        0.355,
+        0.48,
+        0.085
+      ],
+      "confusion": [
+        [
+          71,
+          98,
+          31
+        ],
+        [
+          79,
+          96,
+          25
+        ],
+        [
+          91,
+          92,
+          17
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.33166666666666667,
+      "macro_f1": 0.33111104224983556,
+      "recall": [
+        0.385,
+        0.325,
+        0.285
+      ],
+      "confusion": [
+        [
+          77,
+          84,
+          39
+        ],
+        [
+          84,
+          65,
+          51
+        ],
+        [
+          89,
+          54,
+          57
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.35833333333333334,
+      "macro_f1": 0.33394314852799156,
+      "recall": [
+        0.32,
+        0.14,
+        0.615
+      ],
+      "confusion": [
+        [
+          64,
+          69,
+          67
+        ],
+        [
+          61,
+          28,
+          111
+        ],
+        [
+          60,
+          17,
+          123
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.33,
+      "macro_f1": 0.313905985308022,
+      "recall": [
+        0.41,
+        0.435,
+        0.145
+      ],
+      "confusion": [
+        [
+          82,
+          95,
+          23
+        ],
+        [
+          88,
+          87,
+          25
+        ],
+        [
+          90,
+          81,
+          29
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.30333333333333334,
+      "macro_f1": 0.30108701759014306,
+      "recall": [
+        0.385,
+        0.27,
+        0.255
+      ],
+      "confusion": [
+        [
+          77,
+          81,
+          42
+        ],
+        [
+          90,
+          54,
+          56
+        ],
+        [
+          93,
+          56,
+          51
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.35333333333333333,
+      "macro_f1": 0.3196225061289067,
+      "recall": [
+        0.315,
+        0.095,
+        0.65
+      ],
+      "confusion": [
+        [
+          63,
+          64,
+          73
+        ],
+        [
+          59,
+          19,
+          122
+        ],
+        [
+          51,
+          19,
+          130
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.32166666666666666,
+      "macro_f1": 0.30766598421142977,
+      "recall": [
+        0.41,
+        0.405,
+        0.15
+      ],
+      "confusion": [
+        [
+          82,
+          94,
+          24
+        ],
+        [
+          92,
+          81,
+          27
+        ],
+        [
+          89,
+          81,
+          30
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.325,
+      "macro_f1": 0.3225896737942711,
+      "recall": [
+        0.42,
+        0.295,
+        0.26
+      ],
+      "confusion": [
+        [
+          84,
+          85,
+          31
+        ],
+        [
+          95,
+          59,
+          46
+        ],
+        [
+          95,
+          53,
+          52
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.35,
+      "macro_f1": 0.32012352257548465,
+      "recall": [
+        0.34,
+        0.095,
+        0.615
+      ],
+      "confusion": [
+        [
+          68,
+          68,
+          64
+        ],
+        [
+          62,
+          19,
+          119
+        ],
+        [
+          59,
+          18,
+          123
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.33,
+      "macro_f1": 0.30857203599852645,
+      "recall": [
+        0.445,
+        0.425,
+        0.12
+      ],
+      "confusion": [
+        [
+          89,
+          90,
+          21
+        ],
+        [
+          93,
+          85,
+          22
+        ],
+        [
+          94,
+          82,
+          24
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.4266666666666667,
+      "macro_f1": 0.40735248182022527,
+      "recall": [
+        0.5433333333333333,
+        0.17666666666666667,
+        0.56
+      ],
+      "confusion": [
+        [
+          163,
+          44,
+          93
+        ],
+        [
+          181,
+          53,
+          66
+        ],
+        [
+          82,
+          50,
+          168
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.4266666666666667,
+      "macro_f1": 0.40735248182022527,
+      "recall": [
+        0.5433333333333333,
+        0.17666666666666667,
+        0.56
+      ],
+      "confusion": [
+        [
+          163,
+          44,
+          93
+        ],
+        [
+          181,
+          53,
+          66
+        ],
+        [
+          82,
+          50,
+          168
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.4266666666666667,
+      "macro_f1": 0.40735248182022527,
+      "recall": [
+        0.5433333333333333,
+        0.17666666666666667,
+        0.56
+      ],
+      "confusion": [
+        [
+          163,
+          44,
+          93
+        ],
+        [
+          181,
+          53,
+          66
+        ],
+        [
+          82,
+          50,
+          168
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.4077777777777778,
+      "macro_f1": 0.39480395303639854,
+      "recall": [
+        0.58,
+        0.41333333333333333,
+        0.23
+      ],
+      "confusion": [
+        [
+          174,
+          59,
+          67
+        ],
+        [
+          140,
+          124,
+          36
+        ],
+        [
+          126,
+          105,
+          69
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.43,
+      "macro_f1": 0.42090386236461264,
+      "recall": [
+        0.5233333333333333,
+        0.2633333333333333,
+        0.5033333333333333
+      ],
+      "confusion": [
+        [
+          157,
+          38,
+          105
+        ],
+        [
+          125,
+          79,
+          96
+        ],
+        [
+          101,
+          48,
+          151
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.39,
+      "macro_f1": 0.3622870630068917,
+      "recall": [
+        0.57,
+        0.47,
+        0.13
+      ],
+      "confusion": [
+        [
+          171,
+          73,
+          56
+        ],
+        [
+          140,
+          141,
+          19
+        ],
+        [
+          123,
+          138,
+          39
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.39530477891846233,
+      "recall": [
+        0.57,
+        0.4066666666666667,
+        0.24333333333333335
+      ],
+      "confusion": [
+        [
+          171,
+          71,
+          58
+        ],
+        [
+          126,
+          122,
+          52
+        ],
+        [
+          116,
+          111,
+          73
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.41,
+      "macro_f1": 0.39889738099146294,
+      "recall": [
+        0.5066666666666667,
+        0.23,
+        0.49333333333333335
+      ],
+      "confusion": [
+        [
+          152,
+          56,
+          92
+        ],
+        [
+          111,
+          69,
+          120
+        ],
+        [
+          96,
+          56,
+          148
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.4033333333333333,
+      "macro_f1": 0.377449595899515,
+      "recall": [
+        0.5666666666666667,
+        0.49666666666666665,
+        0.14666666666666667
+      ],
+      "confusion": [
+        [
+          170,
+          86,
+          44
+        ],
+        [
+          124,
+          149,
+          27
+        ],
+        [
+          121,
+          135,
+          44
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.4222222222222222,
+      "macro_f1": 0.4079850500722357,
+      "recall": [
+        0.6166666666666667,
+        0.41333333333333333,
+        0.23666666666666666
+      ],
+      "confusion": [
+        [
+          185,
+          46,
+          69
+        ],
+        [
+          143,
+          124,
+          33
+        ],
+        [
+          128,
+          101,
+          71
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.41190141523057666,
+      "recall": [
+        0.5266666666666666,
+        0.24,
+        0.5033333333333333
+      ],
+      "confusion": [
+        [
+          158,
+          44,
+          98
+        ],
+        [
+          127,
+          72,
+          101
+        ],
+        [
+          95,
+          54,
+          151
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.41555555555555557,
+      "macro_f1": 0.3891543184196513,
+      "recall": [
+        0.6,
+        0.49666666666666665,
+        0.15
+      ],
+      "confusion": [
+        [
+          180,
+          62,
+          58
+        ],
+        [
+          129,
+          149,
+          22
+        ],
+        [
+          130,
+          125,
+          45
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.40444444444444444,
+      "macro_f1": 0.39320761813980765,
+      "recall": [
+        0.5833333333333334,
+        0.37666666666666665,
+        0.25333333333333335
+      ],
+      "confusion": [
+        [
+          175,
+          65,
+          60
+        ],
+        [
+          143,
+          113,
+          44
+        ],
+        [
+          129,
+          95,
+          76
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.41888888888888887,
+      "macro_f1": 0.4072842285440343,
+      "recall": [
+        0.53,
+        0.23333333333333334,
+        0.49333333333333335
+      ],
+      "confusion": [
+        [
+          159,
+          52,
+          89
+        ],
+        [
+          131,
+          70,
+          99
+        ],
+        [
+          96,
+          56,
+          148
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.4011111111111111,
+      "macro_f1": 0.3776546134282935,
+      "recall": [
+        0.5733333333333334,
+        0.47333333333333333,
+        0.15666666666666668
+      ],
+      "confusion": [
+        [
+          172,
+          72,
+          56
+        ],
+        [
+          137,
+          142,
+          21
+        ],
+        [
+          129,
+          124,
+          47
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.43444444444444447,
+      "macro_f1": 0.4246391003040875,
+      "recall": [
+        0.6,
+        0.42333333333333334,
+        0.28
+      ],
+      "confusion": [
+        [
+          180,
+          60,
+          60
+        ],
+        [
+          133,
+          127,
+          40
+        ],
+        [
+          120,
+          96,
+          84
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.43444444444444447,
+      "macro_f1": 0.42079462656572736,
+      "recall": [
+        0.5233333333333333,
+        0.23,
+        0.55
+      ],
+      "confusion": [
+        [
+          157,
+          50,
+          93
+        ],
+        [
+          126,
+          69,
+          105
+        ],
+        [
+          81,
+          54,
+          165
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 1,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.41888888888888887,
+      "macro_f1": 0.39781237089690413,
+      "recall": [
+        0.59,
+        0.48333333333333334,
+        0.18333333333333332
+      ],
+      "confusion": [
+        [
+          177,
+          77,
+          46
+        ],
+        [
+          129,
+          145,
+          26
+        ],
+        [
+          120,
+          125,
+          55
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.3233333333333333,
+      "macro_f1": 0.3124882882400431,
+      "recall": [
+        0.235,
+        0.505,
+        0.23
+      ],
+      "confusion": [
+        [
+          47,
+          118,
+          35
+        ],
+        [
+          61,
+          101,
+          38
+        ],
+        [
+          58,
+          96,
+          46
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.3233333333333333,
+      "macro_f1": 0.3124882882400431,
+      "recall": [
+        0.235,
+        0.505,
+        0.23
+      ],
+      "confusion": [
+        [
+          47,
+          118,
+          35
+        ],
+        [
+          61,
+          101,
+          38
+        ],
+        [
+          58,
+          96,
+          46
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.3233333333333333,
+      "macro_f1": 0.3124882882400431,
+      "recall": [
+        0.235,
+        0.505,
+        0.23
+      ],
+      "confusion": [
+        [
+          47,
+          118,
+          35
+        ],
+        [
+          61,
+          101,
+          38
+        ],
+        [
+          58,
+          96,
+          46
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.34833333333333333,
+      "macro_f1": 0.2503978594277251,
+      "recall": [
+        0.12,
+        0.885,
+        0.04
+      ],
+      "confusion": [
+        [
+          24,
+          164,
+          12
+        ],
+        [
+          17,
+          177,
+          6
+        ],
+        [
+          21,
+          171,
+          8
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.32666666666666666,
+      "macro_f1": 0.2796617077129682,
+      "recall": [
+        0.135,
+        0.7,
+        0.145
+      ],
+      "confusion": [
+        [
+          27,
+          153,
+          20
+        ],
+        [
+          33,
+          140,
+          27
+        ],
+        [
+          41,
+          130,
+          29
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.345,
+      "macro_f1": 0.2437548379788419,
+      "recall": [
+        0.12,
+        0.885,
+        0.03
+      ],
+      "confusion": [
+        [
+          24,
+          165,
+          11
+        ],
+        [
+          19,
+          177,
+          4
+        ],
+        [
+          17,
+          177,
+          6
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.34,
+      "macro_f1": 0.24030794660067298,
+      "recall": [
+        0.085,
+        0.88,
+        0.055
+      ],
+      "confusion": [
+        [
+          17,
+          173,
+          10
+        ],
+        [
+          17,
+          176,
+          7
+        ],
+        [
+          22,
+          167,
+          11
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.335,
+      "macro_f1": 0.28863838383838386,
+      "recall": [
+        0.145,
+        0.71,
+        0.15
+      ],
+      "confusion": [
+        [
+          29,
+          153,
+          18
+        ],
+        [
+          31,
+          142,
+          27
+        ],
+        [
+          40,
+          130,
+          30
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.345,
+      "macro_f1": 0.24296197724036941,
+      "recall": [
+        0.08,
+        0.895,
+        0.06
+      ],
+      "confusion": [
+        [
+          16,
+          173,
+          11
+        ],
+        [
+          17,
+          179,
+          4
+        ],
+        [
+          17,
+          171,
+          12
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.33666666666666667,
+      "macro_f1": 0.24438530793747115,
+      "recall": [
+        0.135,
+        0.845,
+        0.03
+      ],
+      "confusion": [
+        [
+          27,
+          161,
+          12
+        ],
+        [
+          23,
+          169,
+          8
+        ],
+        [
+          21,
+          173,
+          6
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.355,
+      "macro_f1": 0.31144464992106813,
+      "recall": [
+        0.155,
+        0.73,
+        0.18
+      ],
+      "confusion": [
+        [
+          31,
+          142,
+          27
+        ],
+        [
+          27,
+          146,
+          27
+        ],
+        [
+          48,
+          116,
+          36
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.34833333333333333,
+      "macro_f1": 0.2527502360717658,
+      "recall": [
+        0.135,
+        0.875,
+        0.035
+      ],
+      "confusion": [
+        [
+          27,
+          161,
+          12
+        ],
+        [
+          20,
+          175,
+          5
+        ],
+        [
+          23,
+          170,
+          7
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.3283333333333333,
+      "macro_f1": 0.24464509269263088,
+      "recall": [
+        0.145,
+        0.805,
+        0.035
+      ],
+      "confusion": [
+        [
+          29,
+          161,
+          10
+        ],
+        [
+          28,
+          161,
+          11
+        ],
+        [
+          22,
+          171,
+          7
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.30833333333333335,
+      "macro_f1": 0.28192581473490425,
+      "recall": [
+        0.18,
+        0.58,
+        0.165
+      ],
+      "confusion": [
+        [
+          36,
+          141,
+          23
+        ],
+        [
+          48,
+          116,
+          36
+        ],
+        [
+          50,
+          117,
+          33
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.3433333333333333,
+      "macro_f1": 0.2538754138018844,
+      "recall": [
+        0.155,
+        0.845,
+        0.03
+      ],
+      "confusion": [
+        [
+          31,
+          161,
+          8
+        ],
+        [
+          21,
+          169,
+          10
+        ],
+        [
+          20,
+          174,
+          6
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.3433333333333333,
+      "macro_f1": 0.25517223796546634,
+      "recall": [
+        0.125,
+        0.85,
+        0.055
+      ],
+      "confusion": [
+        [
+          25,
+          165,
+          10
+        ],
+        [
+          25,
+          170,
+          5
+        ],
+        [
+          23,
+          166,
+          11
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.29209166826112987,
+      "recall": [
+        0.165,
+        0.685,
+        0.15
+      ],
+      "confusion": [
+        [
+          33,
+          142,
+          25
+        ],
+        [
+          32,
+          137,
+          31
+        ],
+        [
+          44,
+          126,
+          30
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.3433333333333333,
+      "macro_f1": 0.2478192384204221,
+      "recall": [
+        0.135,
+        0.865,
+        0.03
+      ],
+      "confusion": [
+        [
+          27,
+          161,
+          12
+        ],
+        [
+          22,
+          173,
+          5
+        ],
+        [
+          17,
+          177,
+          6
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.39576224178116454,
+      "recall": [
+        0.30666666666666664,
+        0.8233333333333334,
+        0.18
+      ],
+      "confusion": [
+        [
+          92,
+          145,
+          63
+        ],
+        [
+          36,
+          247,
+          17
+        ],
+        [
+          72,
+          174,
+          54
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.39576224178116454,
+      "recall": [
+        0.30666666666666664,
+        0.8233333333333334,
+        0.18
+      ],
+      "confusion": [
+        [
+          92,
+          145,
+          63
+        ],
+        [
+          36,
+          247,
+          17
+        ],
+        [
+          72,
+          174,
+          54
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.39576224178116454,
+      "recall": [
+        0.30666666666666664,
+        0.8233333333333334,
+        0.18
+      ],
+      "confusion": [
+        [
+          92,
+          145,
+          63
+        ],
+        [
+          36,
+          247,
+          17
+        ],
+        [
+          72,
+          174,
+          54
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.4111111111111111,
+      "macro_f1": 0.3190033331276269,
+      "recall": [
+        0.24333333333333335,
+        0.9633333333333334,
+        0.02666666666666667
+      ],
+      "confusion": [
+        [
+          73,
+          187,
+          40
+        ],
+        [
+          8,
+          289,
+          3
+        ],
+        [
+          32,
+          260,
+          8
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.43555555555555553,
+      "macro_f1": 0.3716424553860415,
+      "recall": [
+        0.2733333333333333,
+        0.9233333333333333,
+        0.11
+      ],
+      "confusion": [
+        [
+          82,
+          157,
+          61
+        ],
+        [
+          8,
+          277,
+          15
+        ],
+        [
+          58,
+          209,
+          33
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.39222222222222225,
+      "macro_f1": 0.3025474336283326,
+      "recall": [
+        0.23333333333333334,
+        0.92,
+        0.023333333333333334
+      ],
+      "confusion": [
+        [
+          70,
+          191,
+          39
+        ],
+        [
+          22,
+          276,
+          2
+        ],
+        [
+          31,
+          262,
+          7
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.31508045120948347,
+      "recall": [
+        0.21666666666666667,
+        0.9633333333333334,
+        0.04
+      ],
+      "confusion": [
+        [
+          65,
+          200,
+          35
+        ],
+        [
+          8,
+          289,
+          3
+        ],
+        [
+          23,
+          265,
+          12
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.43777777777777777,
+      "macro_f1": 0.37630491440702896,
+      "recall": [
+        0.25666666666666665,
+        0.9233333333333333,
+        0.13333333333333333
+      ],
+      "confusion": [
+        [
+          77,
+          168,
+          55
+        ],
+        [
+          9,
+          277,
+          14
+        ],
+        [
+          50,
+          210,
+          40
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.4088888888888889,
+      "macro_f1": 0.31859450001723005,
+      "recall": [
+        0.23333333333333334,
+        0.9566666666666667,
+        0.03666666666666667
+      ],
+      "confusion": [
+        [
+          70,
+          198,
+          32
+        ],
+        [
+          11,
+          287,
+          2
+        ],
+        [
+          25,
+          264,
+          11
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.41,
+      "macro_f1": 0.3189708814793337,
+      "recall": [
+        0.23666666666666666,
+        0.96,
+        0.03333333333333333
+      ],
+      "confusion": [
+        [
+          71,
+          192,
+          37
+        ],
+        [
+          11,
+          288,
+          1
+        ],
+        [
+          27,
+          263,
+          10
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.43666666666666665,
+      "macro_f1": 0.37049911823993426,
+      "recall": [
+        0.2833333333333333,
+        0.9266666666666666,
+        0.1
+      ],
+      "confusion": [
+        [
+          85,
+          158,
+          57
+        ],
+        [
+          11,
+          278,
+          11
+        ],
+        [
+          59,
+          211,
+          30
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.3092171658129105,
+      "recall": [
+        0.24,
+        0.9233333333333333,
+        0.02666666666666667
+      ],
+      "confusion": [
+        [
+          72,
+          190,
+          38
+        ],
+        [
+          19,
+          277,
+          4
+        ],
+        [
+          25,
+          267,
+          8
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.3273277342827314,
+      "recall": [
+        0.22333333333333333,
+        0.9733333333333334,
+        0.05333333333333334
+      ],
+      "confusion": [
+        [
+          67,
+          198,
+          35
+        ],
+        [
+          5,
+          292,
+          3
+        ],
+        [
+          34,
+          250,
+          16
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.43,
+      "macro_f1": 0.37026387613547423,
+      "recall": [
+        0.23,
+        0.91,
+        0.15
+      ],
+      "confusion": [
+        [
+          69,
+          173,
+          58
+        ],
+        [
+          6,
+          273,
+          21
+        ],
+        [
+          52,
+          203,
+          45
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.4,
+      "macro_f1": 0.3147500880057535,
+      "recall": [
+        0.22,
+        0.93,
+        0.05
+      ],
+      "confusion": [
+        [
+          66,
+          200,
+          34
+        ],
+        [
+          17,
+          279,
+          4
+        ],
+        [
+          30,
+          255,
+          15
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.39666666666666667,
+      "macro_f1": 0.3073453970865652,
+      "recall": [
+        0.20666666666666667,
+        0.94,
+        0.043333333333333335
+      ],
+      "confusion": [
+        [
+          62,
+          201,
+          37
+        ],
+        [
+          12,
+          282,
+          6
+        ],
+        [
+          31,
+          256,
+          13
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.4222222222222222,
+      "macro_f1": 0.36236605145482237,
+      "recall": [
+        0.23,
+        0.8966666666666666,
+        0.14
+      ],
+      "confusion": [
+        [
+          69,
+          176,
+          55
+        ],
+        [
+          8,
+          269,
+          23
+        ],
+        [
+          54,
+          204,
+          42
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 2,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.39444444444444443,
+      "macro_f1": 0.3085517236674214,
+      "recall": [
+        0.22,
+        0.92,
+        0.043333333333333335
+      ],
+      "confusion": [
+        [
+          66,
+          198,
+          36
+        ],
+        [
+          20,
+          276,
+          4
+        ],
+        [
+          33,
+          254,
+          13
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.34,
+      "macro_f1": 0.3037100322589778,
+      "recall": [
+        0.12,
+        0.245,
+        0.655
+      ],
+      "confusion": [
+        [
+          24,
+          64,
+          112
+        ],
+        [
+          27,
+          49,
+          124
+        ],
+        [
+          29,
+          40,
+          131
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.34,
+      "macro_f1": 0.3037100322589778,
+      "recall": [
+        0.12,
+        0.245,
+        0.655
+      ],
+      "confusion": [
+        [
+          24,
+          64,
+          112
+        ],
+        [
+          27,
+          49,
+          124
+        ],
+        [
+          29,
+          40,
+          131
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.34,
+      "macro_f1": 0.3037100322589778,
+      "recall": [
+        0.12,
+        0.245,
+        0.655
+      ],
+      "confusion": [
+        [
+          24,
+          64,
+          112
+        ],
+        [
+          27,
+          49,
+          124
+        ],
+        [
+          29,
+          40,
+          131
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.32666666666666666,
+      "macro_f1": 0.2684511854851856,
+      "recall": [
+        0.015,
+        0.455,
+        0.51
+      ],
+      "confusion": [
+        [
+          3,
+          79,
+          118
+        ],
+        [
+          1,
+          91,
+          108
+        ],
+        [
+          1,
+          97,
+          102
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.335,
+      "macro_f1": 0.2935421246829308,
+      "recall": [
+        0.06,
+        0.395,
+        0.55
+      ],
+      "confusion": [
+        [
+          12,
+          75,
+          113
+        ],
+        [
+          11,
+          79,
+          110
+        ],
+        [
+          12,
+          78,
+          110
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.31333333333333335,
+      "macro_f1": 0.25758028193400034,
+      "recall": [
+        0.015,
+        0.435,
+        0.49
+      ],
+      "confusion": [
+        [
+          3,
+          82,
+          115
+        ],
+        [
+          2,
+          87,
+          111
+        ],
+        [
+          0,
+          102,
+          98
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.33666666666666667,
+      "macro_f1": 0.2759626917850521,
+      "recall": [
+        0.015,
+        0.445,
+        0.55
+      ],
+      "confusion": [
+        [
+          3,
+          85,
+          112
+        ],
+        [
+          2,
+          89,
+          109
+        ],
+        [
+          1,
+          89,
+          110
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.345,
+      "macro_f1": 0.291889099899501,
+      "recall": [
+        0.035,
+        0.4,
+        0.6
+      ],
+      "confusion": [
+        [
+          7,
+          82,
+          111
+        ],
+        [
+          10,
+          80,
+          110
+        ],
+        [
+          10,
+          70,
+          120
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.3383333333333333,
+      "macro_f1": 0.2756062154487901,
+      "recall": [
+        0.01,
+        0.455,
+        0.55
+      ],
+      "confusion": [
+        [
+          2,
+          83,
+          115
+        ],
+        [
+          3,
+          91,
+          106
+        ],
+        [
+          1,
+          89,
+          110
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.35,
+      "macro_f1": 0.2859296373416624,
+      "recall": [
+        0.015,
+        0.45,
+        0.585
+      ],
+      "confusion": [
+        [
+          3,
+          79,
+          118
+        ],
+        [
+          1,
+          90,
+          109
+        ],
+        [
+          0,
+          83,
+          117
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.3283333333333333,
+      "macro_f1": 0.2857167316076937,
+      "recall": [
+        0.055,
+        0.37,
+        0.56
+      ],
+      "confusion": [
+        [
+          11,
+          77,
+          112
+        ],
+        [
+          9,
+          74,
+          117
+        ],
+        [
+          16,
+          72,
+          112
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.34,
+      "macro_f1": 0.27825447790901753,
+      "recall": [
+        0.015,
+        0.44,
+        0.565
+      ],
+      "confusion": [
+        [
+          3,
+          79,
+          118
+        ],
+        [
+          1,
+          88,
+          111
+        ],
+        [
+          1,
+          86,
+          113
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.31,
+      "macro_f1": 0.25152594295449243,
+      "recall": [
+        0.01,
+        0.4,
+        0.52
+      ],
+      "confusion": [
+        [
+          2,
+          78,
+          120
+        ],
+        [
+          0,
+          80,
+          120
+        ],
+        [
+          0,
+          96,
+          104
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.31333333333333335,
+      "macro_f1": 0.26962669683257917,
+      "recall": [
+        0.045,
+        0.335,
+        0.56
+      ],
+      "confusion": [
+        [
+          9,
+          77,
+          114
+        ],
+        [
+          15,
+          67,
+          118
+        ],
+        [
+          16,
+          72,
+          112
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.30333333333333334,
+      "macro_f1": 0.24653238549545287,
+      "recall": [
+        0.01,
+        0.4,
+        0.5
+      ],
+      "confusion": [
+        [
+          2,
+          77,
+          121
+        ],
+        [
+          0,
+          80,
+          120
+        ],
+        [
+          0,
+          100,
+          100
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.345,
+      "macro_f1": 0.2883755141906483,
+      "recall": [
+        0.03,
+        0.435,
+        0.57
+      ],
+      "confusion": [
+        [
+          6,
+          85,
+          109
+        ],
+        [
+          2,
+          87,
+          111
+        ],
+        [
+          1,
+          85,
+          114
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.3416666666666667,
+      "macro_f1": 0.2997084799426636,
+      "recall": [
+        0.07,
+        0.365,
+        0.59
+      ],
+      "confusion": [
+        [
+          14,
+          79,
+          107
+        ],
+        [
+          10,
+          73,
+          117
+        ],
+        [
+          9,
+          73,
+          118
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "reciprocal",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.35333333333333333,
+      "macro_f1": 0.2933394832452177,
+      "recall": [
+        0.025,
+        0.45,
+        0.585
+      ],
+      "confusion": [
+        [
+          5,
+          83,
+          112
+        ],
+        [
+          3,
+          90,
+          107
+        ],
+        [
+          1,
+          82,
+          117
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "linear",
+      "accuracy": 0.49777777777777776,
+      "macro_f1": 0.45062284236790856,
+      "recall": [
+        0.11333333333333333,
+        0.76,
+        0.62
+      ],
+      "confusion": [
+        [
+          34,
+          69,
+          197
+        ],
+        [
+          2,
+          228,
+          70
+        ],
+        [
+          35,
+          79,
+          186
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "coverage_pool",
+      "accuracy": 0.49777777777777776,
+      "macro_f1": 0.45062284236790856,
+      "recall": [
+        0.11333333333333333,
+        0.76,
+        0.62
+      ],
+      "confusion": [
+        [
+          34,
+          69,
+          197
+        ],
+        [
+          2,
+          228,
+          70
+        ],
+        [
+          35,
+          79,
+          186
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 0,
+      "mode": "clean",
+      "mask_seed": null,
+      "method": "shifted_pool",
+      "accuracy": 0.49777777777777776,
+      "macro_f1": 0.45062284236790856,
+      "recall": [
+        0.11333333333333333,
+        0.76,
+        0.62
+      ],
+      "confusion": [
+        [
+          34,
+          69,
+          197
+        ],
+        [
+          2,
+          228,
+          70
+        ],
+        [
+          35,
+          79,
+          186
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "linear",
+      "accuracy": 0.4211111111111111,
+      "macro_f1": 0.3445538184929995,
+      "recall": [
+        0.013333333333333334,
+        0.7133333333333334,
+        0.5366666666666666
+      ],
+      "confusion": [
+        [
+          4,
+          80,
+          216
+        ],
+        [
+          0,
+          214,
+          86
+        ],
+        [
+          2,
+          137,
+          161
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "coverage_pool",
+      "accuracy": 0.43222222222222223,
+      "macro_f1": 0.38004002537355674,
+      "recall": [
+        0.07,
+        0.6766666666666666,
+        0.55
+      ],
+      "confusion": [
+        [
+          21,
+          72,
+          207
+        ],
+        [
+          2,
+          203,
+          95
+        ],
+        [
+          18,
+          117,
+          165
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120201,
+      "method": "shifted_pool",
+      "accuracy": 0.4077777777777778,
+      "macro_f1": 0.33892404213671945,
+      "recall": [
+        0.023333333333333334,
+        0.6666666666666666,
+        0.5333333333333333
+      ],
+      "confusion": [
+        [
+          7,
+          80,
+          213
+        ],
+        [
+          1,
+          200,
+          99
+        ],
+        [
+          2,
+          138,
+          160
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "linear",
+      "accuracy": 0.41333333333333333,
+      "macro_f1": 0.3476030230833813,
+      "recall": [
+        0.03333333333333333,
+        0.6466666666666666,
+        0.56
+      ],
+      "confusion": [
+        [
+          10,
+          87,
+          203
+        ],
+        [
+          0,
+          194,
+          106
+        ],
+        [
+          3,
+          129,
+          168
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "coverage_pool",
+      "accuracy": 0.4411111111111111,
+      "macro_f1": 0.3898127701878324,
+      "recall": [
+        0.08,
+        0.63,
+        0.6133333333333333
+      ],
+      "confusion": [
+        [
+          24,
+          82,
+          194
+        ],
+        [
+          1,
+          189,
+          110
+        ],
+        [
+          12,
+          104,
+          184
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120202,
+      "method": "shifted_pool",
+      "accuracy": 0.4066666666666667,
+      "macro_f1": 0.3426935772886477,
+      "recall": [
+        0.03333333333333333,
+        0.63,
+        0.5566666666666666
+      ],
+      "confusion": [
+        [
+          10,
+          86,
+          204
+        ],
+        [
+          1,
+          189,
+          110
+        ],
+        [
+          4,
+          129,
+          167
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "linear",
+      "accuracy": 0.44222222222222224,
+      "macro_f1": 0.3726765551767188,
+      "recall": [
+        0.04,
+        0.7133333333333334,
+        0.5733333333333334
+      ],
+      "confusion": [
+        [
+          12,
+          86,
+          202
+        ],
+        [
+          0,
+          214,
+          86
+        ],
+        [
+          1,
+          127,
+          172
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "coverage_pool",
+      "accuracy": 0.44666666666666666,
+      "macro_f1": 0.3895691726734505,
+      "recall": [
+        0.07,
+        0.69,
+        0.58
+      ],
+      "confusion": [
+        [
+          21,
+          87,
+          192
+        ],
+        [
+          1,
+          207,
+          92
+        ],
+        [
+          10,
+          116,
+          174
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120203,
+      "method": "shifted_pool",
+      "accuracy": 0.4411111111111111,
+      "macro_f1": 0.3736832701111852,
+      "recall": [
+        0.043333333333333335,
+        0.7033333333333334,
+        0.5766666666666667
+      ],
+      "confusion": [
+        [
+          13,
+          84,
+          203
+        ],
+        [
+          2,
+          211,
+          87
+        ],
+        [
+          1,
+          126,
+          173
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "linear",
+      "accuracy": 0.43333333333333335,
+      "macro_f1": 0.3609028383221932,
+      "recall": [
+        0.02666666666666667,
+        0.69,
+        0.5833333333333334
+      ],
+      "confusion": [
+        [
+          8,
+          83,
+          209
+        ],
+        [
+          0,
+          207,
+          93
+        ],
+        [
+          2,
+          123,
+          175
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "coverage_pool",
+      "accuracy": 0.43444444444444447,
+      "macro_f1": 0.3749313847418371,
+      "recall": [
+        0.05,
+        0.6633333333333333,
+        0.59
+      ],
+      "confusion": [
+        [
+          15,
+          83,
+          202
+        ],
+        [
+          3,
+          199,
+          98
+        ],
+        [
+          19,
+          104,
+          177
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120204,
+      "method": "shifted_pool",
+      "accuracy": 0.42333333333333334,
+      "macro_f1": 0.3518481182477639,
+      "recall": [
+        0.023333333333333334,
+        0.66,
+        0.5866666666666667
+      ],
+      "confusion": [
+        [
+          7,
+          81,
+          212
+        ],
+        [
+          1,
+          198,
+          101
+        ],
+        [
+          1,
+          123,
+          176
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "linear",
+      "accuracy": 0.44333333333333336,
+      "macro_f1": 0.37289431776227117,
+      "recall": [
+        0.03666666666666667,
+        0.67,
+        0.6233333333333333
+      ],
+      "confusion": [
+        [
+          11,
+          103,
+          186
+        ],
+        [
+          0,
+          201,
+          99
+        ],
+        [
+          5,
+          108,
+          187
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "coverage_pool",
+      "accuracy": 0.4444444444444444,
+      "macro_f1": 0.38830373293008397,
+      "recall": [
+        0.06666666666666667,
+        0.6533333333333333,
+        0.6133333333333333
+      ],
+      "confusion": [
+        [
+          20,
+          102,
+          178
+        ],
+        [
+          2,
+          196,
+          102
+        ],
+        [
+          23,
+          93,
+          184
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "split": "extra",
+      "model_seed": 3,
+      "rate": 40,
+      "mode": "contiguous_block",
+      "mask_seed": 120205,
+      "method": "shifted_pool",
+      "accuracy": 0.43,
+      "macro_f1": 0.36143028584981063,
+      "recall": [
+        0.03333333333333333,
+        0.6333333333333333,
+        0.6233333333333333
+      ],
+      "confusion": [
+        [
+          10,
+          98,
+          192
+        ],
+        [
+          2,
+          190,
+          108
+        ],
+        [
+          5,
+          108,
+          187
+        ]
+      ]
+    }
+  ]
+}

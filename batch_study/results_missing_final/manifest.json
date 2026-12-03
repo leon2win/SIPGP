@@ -1,0 +1,182 @@
+[
+  {
+    "bearing": "K005",
+    "label": 0,
+    "record": "K005/N15_M07_F10_K005_5.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256002,
+    "sha256": "2bcb68a21d69de7ddb4ed6fdf26159637c070e660eceb435c1f887038bace35a"
+  },
+  {
+    "bearing": "K005",
+    "label": 0,
+    "record": "K005/N15_M07_F10_K005_7.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256528,
+    "sha256": "ddf0f1abd42c6dc2a7d469a717bd1c7141f55190c7cabf7e798133692b4324ba"
+  },
+  {
+    "bearing": "K005",
+    "label": 0,
+    "record": "K005/N15_M07_F10_K005_3.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 257205,
+    "sha256": "17f9cba66585b8f946ea89fe3b349a53d1cffaa37f613f084153b3fa695422f9"
+  },
+  {
+    "bearing": "K006",
+    "label": 0,
+    "record": "K006/N15_M07_F10_K006_3.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 257427,
+    "sha256": "999645283382461e85f129ffe24ee38d4b1526d25f3532236c1167bb2b6540bd"
+  },
+  {
+    "bearing": "K006",
+    "label": 0,
+    "record": "K006/N15_M07_F10_K006_5.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256001,
+    "sha256": "0fa95c62dd7ae81acbffb7d6a439ada3da71f66b6dddf806b87313277d372aa3"
+  },
+  {
+    "bearing": "K006",
+    "label": 0,
+    "record": "K006/N15_M07_F10_K006_11.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256001,
+    "sha256": "e74611789569aaed85d8577ceb1aeb67a2e345b46c5e1360b7a2cfdd66b8e05b"
+  },
+  {
+    "bearing": "KA01",
+    "label": 1,
+    "record": "KA01/N15_M07_F10_KA01_19.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256079,
+    "sha256": "a5fb0bf732d38f29048d384550393ddf6b69cd48f26da69326793a6711f87627"
+  },
+  {
+    "bearing": "KA01",
+    "label": 1,
+    "record": "KA01/N15_M07_F10_KA01_10.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256000,
+    "sha256": "20386f62286c76d2c89826088601a3cd628e59a33ede143b6752f2f2734a55bb"
+  },
+  {
+    "bearing": "KA01",
+    "label": 1,
+    "record": "KA01/N15_M07_F10_KA01_8.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256001,
+    "sha256": "16ea1fafce7e0f2656b7f5b85403ebb88fa77238e6a138b92f76aaa0e7d66a0a"
+  },
+  {
+    "bearing": "KA07",
+    "label": 1,
+    "record": "KA07/N15_M07_F10_KA07_8.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256002,
+    "sha256": "783c3dce8e313ba1a9ccf3763882d76ac1d40bce2970ac6b5e8c8048171b06a0"
+  },
+  {
+    "bearing": "KA07",
+    "label": 1,
+    "record": "KA07/N15_M07_F10_KA07_12.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256001,
+    "sha256": "523352e4270bcf1c1e4213062ca35135bc71958c6e5121deb3577a5f4e049a5a"
+  },
+  {
+    "bearing": "KA07",
+    "label": 1,
+    "record": "KA07/N15_M07_F10_KA07_18.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256001,
+    "sha256": "846f7500cc92ad93976a4c8e86a4e5061b58770a6a1ca8029f45d54dfda23715"
+  },
+  {
+    "bearing": "KI01",
+    "label": 2,
+    "record": "KI01/N15_M07_F10_KI01_20.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256132,
+    "sha256": "47f30d3a48b82c3ccfdb8bd043ac4ce94346ed14e89231044b1cba65427e5364"
+  },
+  {
+    "bearing": "KI01",
+    "label": 2,
+    "record": "KI01/N15_M07_F10_KI01_16.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256110,
+    "sha256": "1a388b5dd0e5ce390d70af6b5ac4162a0fbef732a409d992393aedab71bcc34b"
+  },
+  {
+    "bearing": "KI01",
+    "label": 2,
+    "record": "KI01/N15_M07_F10_KI01_8.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256001,
+    "sha256": "280f8ca2a61bb089d090f20500e5c866e46108225302749e2557b336e9ccb349"
+  },
+  {
+    "bearing": "KI05",
+    "label": 2,
+    "record": "KI05/N15_M07_F10_KI05_6.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256085,
+    "sha256": "aef6785aab5f24018c234afcc011a58c3c742cda1fa28a5caf974526cab30d76"
+  },
+  {
+    "bearing": "KI05",
+    "label": 2,
+    "record": "KI05/N15_M07_F10_KI05_1.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 258095,
+    "sha256": "5c48ad5867cb6fefcb81087b05ee9c8892042d957799eea8e4ebc7ff66d799fe"
+  },
+  {
+    "bearing": "KI05",
+    "label": 2,
+    "record": "KI05/N15_M07_F10_KI05_14.mat",
+    "channel": "vibration_1",
+    "first_sample": 0,
+    "windows": 100,
+    "source_samples": 256088,
+    "sha256": "ed5b2502b8ae601cdfe8204964f2cf910df1efc668602ed596bd337a238b3881"
+  }
+]

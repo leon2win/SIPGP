@@ -1,0 +1,449 @@
+{
+  "device": "mps",
+  "results": [
+    {
+      "seed": 1,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 32,
+      "validation_batch_mean_pct": 99.8046875,
+      "accuracy": 0.8325,
+      "macro_f1": 0.8111911700987808,
+      "confusion": [
+        [
+          97,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          55,
+          9,
+          0,
+          36
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 99.609375,
+      "accuracy": 0.83,
+      "macro_f1": 0.8088260679789362,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          99,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          66,
+          1,
+          0,
+          33
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 98.2421875,
+      "accuracy": 0.8175,
+      "macro_f1": 0.7974944088082774,
+      "confusion": [
+        [
+          90,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          53,
+          10,
+          0,
+          37
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 96.02864583333333,
+      "accuracy": 0.935,
+      "macro_f1": 0.9362243676341189,
+      "confusion": [
+        [
+          89,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          97,
+          3
+        ],
+        [
+          0,
+          12,
+          0,
+          88
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 27,
+      "validation_batch_mean_pct": 60.9375,
+      "accuracy": 0.5,
+      "macro_f1": 0.375,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 99.8046875,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 96.91840277777777,
+      "accuracy": 0.805,
+      "macro_f1": 0.7933550082564402,
+      "confusion": [
+        [
+          99,
+          0,
+          0,
+          1
+        ],
+        [
+          13,
+          87,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          64,
+          0,
+          0,
+          36
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 89.84375,
+      "accuracy": 0.6175,
+      "macro_f1": 0.5589839440639792,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          56,
+          44,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          97,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 35,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 0.875,
+      "macro_f1": 0.8685273790536948,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          98,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          48,
+          0,
+          0,
+          52
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 98.2421875,
+      "accuracy": 0.8175,
+      "macro_f1": 0.8037230196146118,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          91,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          64,
+          0,
+          0,
+          36
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 18,
+      "validation_batch_mean_pct": 60.9375,
+      "accuracy": 0.5,
+      "macro_f1": 0.375,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "XJTUBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 33,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    }
+  ]
+}

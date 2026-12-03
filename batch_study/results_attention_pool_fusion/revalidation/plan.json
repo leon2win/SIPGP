@@ -1,0 +1,8 @@
+{
+  "development": "Recompute legacy GP results from saved per-window labels and predictions. Replay A/B/C/D on the locked Paderborn development panels using the same saved, checksum-verified weights, masks, panels and class mapping. Compare all 288 saved and replayed prediction sets.",
+  "candidate_exponents": {"D_soft": 0.5, "D_strong": 2.0},
+  "candidate_definition": "Keep SIP pretraining, encoder, classifier, interpolation and five-bin smoothing. Use coverage raised to the exponent before normalized weighted mean. Original SIPGP is D, exponent 1.",
+  "candidate_selection": "Use only development results at 40% single block missingness before evaluating Ottawa. Choose the largest accuracy improvement over D among candidates with non-increased mean inner false alarms and no accuracy decline relative to D in either support set. Break ties on macro-F1. If none qualifies, retain D.",
+  "external": "Use the 15 Ottawa bearings declared in the prior protocol without Ottawa fine-tuning, calibration or model selection. Evaluate A/B/C/D, the one selected development candidate when distinct, and the PU-fitted spectral baseline. Cover intact inputs, 40% single continuous gap, and 40% split across two gaps, with five matched masks per gap condition.",
+  "decision": "Report independent exploratory accuracy and macro-F1, recall and false alarms, including by bearing and support set. The original joint claim of reducing false alarms while preserving recall and improving accuracy retains its original criteria. Do not rank configurations for selection based on external performance. Previous archived runs and all candidate scores are retained."
+}

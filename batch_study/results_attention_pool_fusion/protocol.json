@@ -1,0 +1,360 @@
+{
+  "status": "Step 1 complete; no performance measured",
+  "question": "Can per-segment attention masking reduce false inner-race alarms caused by gap-aware pooling while preserving inner-race recall under 40% single-block missingness?",
+  "groups": {
+    "A": [
+      "original",
+      "ordinary average"
+    ],
+    "B": [
+      "original",
+      "gap-aware pooling"
+    ],
+    "C": [
+      "individual",
+      "ordinary average"
+    ],
+    "D": [
+      "individual",
+      "gap-aware pooling"
+    ]
+  },
+  "pretraining": {
+    "lr": 0.03,
+    "epochs": 60,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "source_bearings": [
+      "KA22",
+      "KA30",
+      "KB23",
+      "KB24",
+      "KB27",
+      "KI17",
+      "KI18",
+      "KI21"
+    ],
+    "pretraining_metadata_sha256": "839e9f1b393021ef02c9761325f60ee49d6c7437e6e7f42c4ee0fe23cfc0ada2",
+    "input_sha256": "a8ab66f9ab8f1afd9376e739b87bc7c8ac0bc741aad40cc5f0d6cf07f24b628c",
+    "checkpoints": [
+      {
+        "epochs": 60,
+        "seed": 1,
+        "method": "original",
+        "lr": 0.03,
+        "final_loss": 1.909615233540535,
+        "checkpoint": "wave_60_1_original_lr0.03.pth",
+        "source_label_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "path": "results_cross_bearing_pretrain/wave_60_1_original_lr0.03.pth",
+        "sha256": "35e79992297fa885df1492b255db8ec306b556c88df42f753c88abe0de083bbf"
+      },
+      {
+        "epochs": 60,
+        "seed": 1,
+        "method": "individual",
+        "lr": 0.03,
+        "final_loss": 1.878603532910347,
+        "checkpoint": "wave_60_1_individual_lr0.03.pth",
+        "source_label_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "path": "results_cross_bearing_pretrain/wave_60_1_individual_lr0.03.pth",
+        "sha256": "7763cfef11e877329fa097a9fcfa0f4ddd7f0dd6abfb352ace8ed39292c7e05c"
+      },
+      {
+        "epochs": 60,
+        "seed": 2,
+        "method": "original",
+        "lr": 0.03,
+        "final_loss": 1.8675705939531326,
+        "checkpoint": "wave_60_2_original_lr0.03.pth",
+        "source_label_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "path": "results_cross_bearing_pretrain/wave_60_2_original_lr0.03.pth",
+        "sha256": "98c1f9a2ea39d4e86fda64073874966ace8c93ef1ffaf1dcb2ad9273a0a6efc9"
+      },
+      {
+        "epochs": 60,
+        "seed": 2,
+        "method": "individual",
+        "lr": 0.03,
+        "final_loss": 1.877421423792839,
+        "checkpoint": "wave_60_2_individual_lr0.03.pth",
+        "source_label_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "path": "results_cross_bearing_pretrain/wave_60_2_individual_lr0.03.pth",
+        "sha256": "b3c9f905f05dbfa78b963daa2c537291968f7fc7f66570dd363d453cdecf8b0a"
+      },
+      {
+        "epochs": 60,
+        "seed": 3,
+        "method": "original",
+        "lr": 0.03,
+        "final_loss": 1.9765302389860153,
+        "checkpoint": "wave_60_3_original_lr0.03.pth",
+        "source_label_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "path": "results_cross_bearing_pretrain/wave_60_3_original_lr0.03.pth",
+        "sha256": "0d658a39427065b05f067520950cf6195cec4e10bd9bcfe4a1c720d606df1807"
+      },
+      {
+        "epochs": 60,
+        "seed": 3,
+        "method": "individual",
+        "lr": 0.03,
+        "final_loss": 1.9297849088907242,
+        "checkpoint": "wave_60_3_individual_lr0.03.pth",
+        "source_label_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "path": "results_cross_bearing_pretrain/wave_60_3_individual_lr0.03.pth",
+        "sha256": "3559c9396b84a593eedf1090b0be80bdfa5b2714af5ac1e0d3878cf6a58b3416"
+      }
+    ],
+    "verification": "All six state dicts load into the wave encoder, missing only the new classifier tensors; finite tensors and matching clean outputs for both pooling methods on a synthetic CPU input."
+  },
+  "shared": {
+    "supports": [
+      {
+        "support": 0,
+        "bearing_split": {
+          "train": [
+            "K002",
+            "KA15",
+            "KI14"
+          ],
+          "validation": [
+            "K002",
+            "KA15",
+            "KI14"
+          ],
+          "test": [
+            "K001",
+            "KA16",
+            "KI16"
+          ]
+        },
+        "input_sha256": {
+          "manifest.json": "7bc07756d6024994e54288e90600a3cebdf8781f0c7d1cd066ef7316044411c0",
+          "train.npz": "3569b296354265ab12fc7b798e534a41ab35722b92de4260c906a519905762c3",
+          "validation.npz": "74ab3144fe11de1fef99fb124ecf556d51f396c5dbcb8e5fe0038758b7c05dc1",
+          "test.npz": "f76b13c3de44d04d70037dfa200defd6451e1ac49855973c450921996ab4590e"
+        },
+        "reciprocal_masks_sha256": "381db865f4b17b698408e6d330bb59f2d966444cffcbd978563da2bf3a2d7e31",
+        "existing_original_finetuned_weights_sha256": {
+          "1": "617ebfe57038031965b787ea4a5131fa9af0b6123c6cb6bea49f021cf8d15718",
+          "2": "70f13c7e753a9fe45123ec9c024ff4e831663a1cf37161ebd40181debd514b6b",
+          "3": "2c42b2e1a3b89087b1397a8a2680b08fcae111e34e05cde38e27b1847f37b91e"
+        }
+      },
+      {
+        "support": 1,
+        "bearing_split": {
+          "train": [
+            "K001",
+            "KA16",
+            "KI16"
+          ],
+          "validation": [
+            "K001",
+            "KA16",
+            "KI16"
+          ],
+          "test": [
+            "K002",
+            "KA15",
+            "KI14"
+          ]
+        },
+        "input_sha256": {
+          "manifest.json": "7f11e0801e3115b30b1387ab3adc7e4c87b338a262ae146117a4238abb7634cf",
+          "train.npz": "aa6f512297ac119f4403ee6bef3fef15d1847f619510459a4ce3ea319b46ab71",
+          "validation.npz": "b3aecd2ae2356fc29a429ddde3c4cec6080f7ec595d4e3b144563e124b3ba794",
+          "test.npz": "ec1769e367084157e20fb8387eafec1566e40ec5d937b32cb253f52f2853e613"
+        },
+        "reciprocal_masks_sha256": "491ccf70d6ca4a23bc2664e980d19c7b170322726176d0f171737997cd2417fa",
+        "existing_original_finetuned_weights_sha256": {
+          "1": "7fff5fbdba8c899abc6c34f2cf59213830f6f65a11f6c552c0f8541bf328c068",
+          "2": "0f869746e51cdcdd6784b7eaefdc13bfd586fdfc8eac3900e778e90603297b85",
+          "3": "7d9e98aaf0e4dff7f5d5d0489abf5f9750704c9a5933ecf2f60901c68e78f07a"
+        }
+      }
+    ],
+    "label_ids": {
+      "0": "healthy",
+      "1": "outer",
+      "2": "inner"
+    },
+    "sample_length": 1024,
+    "fine_tuning": "Existing fit routine, 40 epochs, ordinary pooling, identical validation and hyperparameters. Expand each set of 15 clean labeled windows to 75 with existing training-gap augmentation. Compare both pooling variants using one fit per pretraining method/support/seed. Existing six A/B fits can be reused after verifying checksums.",
+    "preprocessing": "Observed-only min-max normalization followed by linear interpolation. Five-bin coverage pooling fixed.",
+    "mask_seeds": [
+      120201,
+      120202,
+      120203,
+      120204,
+      120205
+    ]
+  },
+  "development": {
+    "test_panels": [
+      "reciprocal for each support",
+      "common K003, KA04, KI04 panel with both supports"
+    ],
+    "common_panel_sha256": {
+      "manifest.json": "eba090125c932ab9b271382f23cd5e9e6e7e76cfe6b89bfcb8982b93a4dd19a9",
+      "test.npz": "297fc35e949ebad27f6863c8006efe68c01b793fd83178e1c25057f3ac04efa0"
+    },
+    "scenarios": {
+      "clean": 0,
+      "block_40": 410
+    },
+    "masks": "Reuse prior masks for reciprocal test and prior extra cases generator; share across A–D",
+    "planned_score_rows": 288,
+    "fits_total": 12,
+    "original_fits_already_available": 6,
+    "screening": "Advance if D improves accuracy and reduces false inner-race alarms vs B, preserving inner-race recall on average. Check directions by support set and whether a single bearing drives the result. Report D vs C and interaction."
+  },
+  "confirmation": {
+    "data": "UORED-VAFCLS V5",
+    "url": "https://data.mendeley.com/datasets/y2px5tg92h/5",
+    "bearing_manifest": "ottawa_holdout_manifest.json",
+    "cohort": "15 Ottawa FAFNIR 203KD units, five per class. Only public metadata was used for selection. All local Paderborn healthy IDs were used previously.",
+    "pu_manifest_audit": {
+      "cross_bearing_data/0/manifest.json": [
+        "K001",
+        "K002",
+        "KA15",
+        "KA16",
+        "KI14",
+        "KI16"
+      ],
+      "cross_bearing_data/1/manifest.json": [
+        "K001",
+        "K002",
+        "KA15",
+        "KA16",
+        "KI14",
+        "KI16"
+      ],
+      "fusion_new_data/manifest.json": [
+        "K003",
+        "KA04",
+        "KI04"
+      ],
+      "independent_data/manifest.json": [
+        "K001",
+        "KA16",
+        "KI16"
+      ],
+      "record_loss_confirm_data/manifest.json": [
+        "K004",
+        "KA05",
+        "KI03"
+      ],
+      "record_rotation_data/1/manifest.json": [
+        "K001",
+        "KA16",
+        "KI16"
+      ],
+      "record_rotation_data/2/manifest.json": [
+        "K001",
+        "KA16",
+        "KI16"
+      ],
+      "results_missing_final/manifest.json": [
+        "K005",
+        "K006",
+        "KA01",
+        "KA07",
+        "KI01",
+        "KI05"
+      ]
+    },
+    "sampling": "Accelerometer, 42 kHz to 64 kHz with fixed polyphase 32/21 resampling, first 100 nonoverlapping 1024-point windows per recording. Fit and select on Paderborn only.",
+    "scenarios": {
+      "clean": 0,
+      "block_40": 410,
+      "two_blocks_40": [
+        205,
+        205
+      ]
+    },
+    "baselines": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "effective-pair autocovariance spectra with PU support centroids"
+    ],
+    "decision": "Include in main method if D reduces inner false alarms, preserves inner recall and improves overall accuracy vs B on new physical bearings, with additional benefit vs C. Check clean and double-gap results; report a descriptive analysis if paired support directions conflict."
+  },
+  "metrics": {
+    "unit": "physical bearing",
+    "measures": [
+      "macro-F1",
+      "accuracy",
+      "per-bearing recall",
+      "confusion matrices",
+      "inner recall",
+      "healthy-to-inner false-alarm rate",
+      "outer-to-inner false-alarm rate"
+    ],
+    "primary_contrast": "D−B on 40% single contiguous gap",
+    "secondary": [
+      "D−C",
+      "(D−C)−(B−A)",
+      "healthy-to-inner and outer-to-inner separately"
+    ]
+  }
+}

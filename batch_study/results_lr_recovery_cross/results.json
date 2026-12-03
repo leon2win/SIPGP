@@ -1,0 +1,116 @@
+{
+  "device": "mps",
+  "results": [
+    {
+      "target": "HITBearing",
+      "epochs": 60,
+      "seed": 3,
+      "finetune_seed": 10001,
+      "method": "original",
+      "pretrain_lr": 0.03,
+      "accuracy": 0.99,
+      "best_epoch": 30,
+      "val_batch_mean": 96.6796875,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          96
+        ]
+      ]
+    },
+    {
+      "target": "HITBearing",
+      "epochs": 60,
+      "seed": 3,
+      "finetune_seed": 10002,
+      "method": "original",
+      "pretrain_lr": 0.03,
+      "accuracy": 0.9875,
+      "best_epoch": 35,
+      "val_batch_mean": 95.59461805555556,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          97,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          98
+        ]
+      ]
+    },
+    {
+      "target": "HITBearing",
+      "epochs": 60,
+      "seed": 3,
+      "finetune_seed": 10003,
+      "method": "original",
+      "pretrain_lr": 0.03,
+      "accuracy": 0.9875,
+      "best_epoch": 34,
+      "val_batch_mean": 96.63628472222223,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          99,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          99,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          97
+        ]
+      ]
+    }
+  ]
+}

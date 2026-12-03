@@ -1,0 +1,98 @@
+[
+  {
+    "epochs": 60,
+    "seed": 4,
+    "method": "original",
+    "lr": 0.03,
+    "final_loss": 2.255083814263344,
+    "checkpoint": "wave_60_4_original_lr0.03.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 4,
+    "method": "original",
+    "lr": 0.1,
+    "final_loss": 2.2693136632442474,
+    "checkpoint": "wave_60_4_original_lr0.1.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 4,
+    "method": "original",
+    "lr": 0.2,
+    "final_loss": 3.256710648536682,
+    "checkpoint": "wave_60_4_original_lr0.2.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 4,
+    "method": "individual",
+    "lr": 0.03,
+    "final_loss": 2.3101040422916412,
+    "checkpoint": "wave_60_4_individual_lr0.03.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 4,
+    "method": "individual",
+    "lr": 0.1,
+    "final_loss": 2.2889848351478577,
+    "checkpoint": "wave_60_4_individual_lr0.1.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 4,
+    "method": "individual",
+    "lr": 0.2,
+    "final_loss": 2.352770686149597,
+    "checkpoint": "wave_60_4_individual_lr0.2.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 5,
+    "method": "original",
+    "lr": 0.03,
+    "final_loss": 2.2492510080337524,
+    "checkpoint": "wave_60_5_original_lr0.03.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 5,
+    "method": "original",
+    "lr": 0.1,
+    "final_loss": 2.3365105986595154,
+    "checkpoint": "wave_60_5_original_lr0.1.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 5,
+    "method": "original",
+    "lr": 0.2,
+    "final_loss": 2.3651510775089264,
+    "checkpoint": "wave_60_5_original_lr0.2.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 5,
+    "method": "individual",
+    "lr": 0.03,
+    "final_loss": 2.255213290452957,
+    "checkpoint": "wave_60_5_individual_lr0.03.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 5,
+    "method": "individual",
+    "lr": 0.1,
+    "final_loss": 2.287203401327133,
+    "checkpoint": "wave_60_5_individual_lr0.1.pth"
+  },
+  {
+    "epochs": 60,
+    "seed": 5,
+    "method": "individual",
+    "lr": 0.2,
+    "final_loss": 2.357358604669571,
+    "checkpoint": "wave_60_5_individual_lr0.2.pth"
+  }
+]

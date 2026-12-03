@@ -1,0 +1,9 @@
+{
+  "group": "D",
+  "coverage_exponent": 1.0,
+  "eligible_candidates": [],
+  "stage2_rows_recalculated": 288,
+  "stage2_rows_with_inference_changes": [],
+  "historical_gp_rows_recalculated": 224,
+  "plan_sha256": "da8592689010a6a7b7ad4f3a0f618d50f98a8042389b14658fb1726c2ac46cb9"
+}

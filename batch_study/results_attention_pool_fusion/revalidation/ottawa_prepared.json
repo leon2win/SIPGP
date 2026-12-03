@@ -1,0 +1,188 @@
+{
+  "sha256": "9180124f3085937c5971186c66ed6193a4119c273dfff0066d018ffe817dac36",
+  "records": [
+    {
+      "bearing": "UO11",
+      "filename": "H_11_0.mat",
+      "raw_sha256": "79ff3b9083c48893e788e90f999d5d9ec9343b837d5ae6e4bbeda92f73d5f5f6",
+      "label": 0,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO12",
+      "filename": "H_12_0.mat",
+      "raw_sha256": "a4d696c7135a32e7e74fc992e4eba7f4c2aa3f0b15c66c02da4f331db1eeea61",
+      "label": 0,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO13",
+      "filename": "H_13_0.mat",
+      "raw_sha256": "59bbd14f2172a34ac0bd4f88b5199c514f87b0bef0c1011cf0ee76ab25c45655",
+      "label": 0,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO15",
+      "filename": "H_15_0.mat",
+      "raw_sha256": "82d5ef8d25ee80ca262cba01389540efe5bc23288848170f820a6a0aa032eb94",
+      "label": 0,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO19",
+      "filename": "H_19_0.mat",
+      "raw_sha256": "799ed5f3e2a1d78a843537ad1cb331cf8f260705c4d6f716107ba7dd1acc5560",
+      "label": 0,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO06",
+      "filename": "O_6_2.mat",
+      "raw_sha256": "c4bf0c1a8677c88e52a99e920358d99487df6c0700355e9d73426d93992aa947",
+      "label": 1,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO07",
+      "filename": "O_7_2.mat",
+      "raw_sha256": "cd271ac36e421404343d1f35e6b5f182b3ae1dc3897e44ba32916316f4aac4d3",
+      "label": 1,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO08",
+      "filename": "O_8_2.mat",
+      "raw_sha256": "2c84c4ca32b8315ab1dad6f20978265a9532848f3369f3b8525782933c02feaf",
+      "label": 1,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO09",
+      "filename": "O_9_2.mat",
+      "raw_sha256": "49badc23e740bd2b999894d51d038e006198b36c9ecfd002873b118a06801a0e",
+      "label": 1,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO10",
+      "filename": "O_10_2.mat",
+      "raw_sha256": "5e058db02a2be6664e73f62808abbd1f56b169529b5b984b6a558529be7c66bf",
+      "label": 1,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO01",
+      "filename": "I_1_2.mat",
+      "raw_sha256": "a184840c4543020ed6cbc27f260bb4b58b284bfa344a13de830717bd8625a4a4",
+      "label": 2,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO02",
+      "filename": "I_2_2.mat",
+      "raw_sha256": "8b3a772f147f2357ed6a64a7f044c25099fff8b5651894121a341116942795e4",
+      "label": 2,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO03",
+      "filename": "I_3_2.mat",
+      "raw_sha256": "5eae38b2f7f53c5e3ffb9f1646d1ceecdd86a6a27beb174630022b2f6998b42f",
+      "label": 2,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO04",
+      "filename": "I_4_2.mat",
+      "raw_sha256": "a261dd8e6eea000987d8d9e0c9491839cce98ae72334e43b5b5e7bb385d5f9bf",
+      "label": 2,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    },
+    {
+      "bearing": "UO05",
+      "filename": "I_5_2.mat",
+      "raw_sha256": "200e1f045cabc7ac239c874d7d2ce26cf9c8db88219a3efe9a1a48c04cd467d9",
+      "label": 2,
+      "channel": "first column, acceleration",
+      "sample_rates_hz": [
+        42000,
+        64000
+      ],
+      "windows": 100
+    }
+  ],
+  "source": "https://data.mendeley.com/datasets/y2px5tg92h/5",
+  "window_length": 1024,
+  "windows_overlap": 0
+}

@@ -1,0 +1,1382 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 3.263506919145584,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 3.2580974102020264,
+    "temperature_exp": 2.6226730346679688,
+    "wave_encoder": {
+      "mean_feature_std": 104.22291257114706,
+      "effective_rank": 1.0114505925354238
+    },
+    "spec_encoder": {
+      "mean_feature_std": 28164.421302192914,
+      "effective_rank": 1.0000000275973289
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.038572604574644204,
+      "effective_rank": 2.7637600566170204
+    },
+    "spec_projection": {
+      "mean_feature_std": 7.556441831070693e-05,
+      "effective_rank": 1.0110767467932307
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 3.256491035223007,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 3.2580983638763428,
+    "temperature_exp": 2.4029741287231445,
+    "wave_encoder": {
+      "mean_feature_std": 141.6052127114143,
+      "effective_rank": 1.0047720881151956
+    },
+    "spec_encoder": {
+      "mean_feature_std": 627.1807325103653,
+      "effective_rank": 1.0000009495495519
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.037169862053140955,
+      "effective_rank": 2.746268175926956
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.0005109113425868056,
+      "effective_rank": 1.0139169522221223
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 3.2597225308418274,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 3.259413719177246,
+    "temperature_exp": 2.176374912261963,
+    "wave_encoder": {
+      "mean_feature_std": 50.77643813038276,
+      "effective_rank": 1.008184404056572
+    },
+    "spec_encoder": {
+      "mean_feature_std": 46.59661491649379,
+      "effective_rank": 1.0000155459919478
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.2610683330558745,
+      "effective_rank": 1.6532194843356371
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.0013983454336965449,
+      "effective_rank": 1.02773819496925
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 3.2644882202148438,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 3.25870418548584,
+    "temperature_exp": 1.9823187589645386,
+    "wave_encoder": {
+      "mean_feature_std": 12.894798246568945,
+      "effective_rank": 1.0244678374295255
+    },
+    "spec_encoder": {
+      "mean_feature_std": 10.381661507220898,
+      "effective_rank": 1.0006535911303034
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.32903590466398236,
+      "effective_rank": 1.4318809048648073
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.011307324258762333,
+      "effective_rank": 1.094175737030858
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 3.2282429933547974,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 3.225614070892334,
+    "temperature_exp": 1.8696147203445435,
+    "wave_encoder": {
+      "mean_feature_std": 3.902163510937729,
+      "effective_rank": 1.0944930165173363
+    },
+    "spec_encoder": {
+      "mean_feature_std": 3.5152907849744146,
+      "effective_rank": 1.0331908401952945
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.3502854600412165,
+      "effective_rank": 2.1726271993445097
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.19775207845137166,
+      "effective_rank": 1.3735658363102856
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 3.2128290832042694,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 3.0686864852905273,
+    "temperature_exp": 2.0461339950561523,
+    "wave_encoder": {
+      "mean_feature_std": 1.2822366015942417,
+      "effective_rank": 2.1289765317511598
+    },
+    "spec_encoder": {
+      "mean_feature_std": 1.4434475613858653,
+      "effective_rank": 1.2743218903307014
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.4242517678720225,
+      "effective_rank": 2.1038044957598223
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.39127041643444027,
+      "effective_rank": 1.4422119926316814
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 3.1555129289627075,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 3.282954454421997,
+    "temperature_exp": 2.629193067550659,
+    "wave_encoder": {
+      "mean_feature_std": 2.2136406502248254,
+      "effective_rank": 1.556216710843789
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.8553033104675287,
+      "effective_rank": 1.792512287337197
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.5102462719398367,
+      "effective_rank": 1.3424413676703186
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6397391191168453,
+      "effective_rank": 1.517569147546504
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 3.0642182528972626,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 3.277714252471924,
+    "temperature_exp": 3.602339267730713,
+    "wave_encoder": {
+      "mean_feature_std": 4.387901417836177,
+      "effective_rank": 1.1069099274561731
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6420916381184825,
+      "effective_rank": 2.234316215407627
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6891962727215197,
+      "effective_rank": 1.0813504446122366
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7221668507413204,
+      "effective_rank": 1.6684103677128126
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 3.1181023716926575,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 3.4473822116851807,
+    "temperature_exp": 2.9630374908447266,
+    "wave_encoder": {
+      "mean_feature_std": 1.4169993608261342,
+      "effective_rank": 1.3793352000898895
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.45828191687132447,
+      "effective_rank": 2.0295997588103916
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.7293630767645221,
+      "effective_rank": 1.5658641751102047
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5306776561661914,
+      "effective_rank": 1.5789053161901652
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 3.051413059234619,
+    "match_accuracy": 0.09615384787321091,
+    "eval_loss": 2.882267475128174,
+    "temperature_exp": 3.441080093383789,
+    "wave_encoder": {
+      "mean_feature_std": 2.0396821436011363,
+      "effective_rank": 1.2870988544948323
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.48147921363812124,
+      "effective_rank": 1.8746217396865603
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6936729571498399,
+      "effective_rank": 1.4458529001659393
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5401925288153584,
+      "effective_rank": 1.5971910960722142
+    }
+  },
+  {
+    "epoch": 11,
+    "train_loss": 2.941007077693939,
+    "match_accuracy": 0.05769231170415878,
+    "eval_loss": 4.220338344573975,
+    "temperature_exp": 5.433869361877441,
+    "wave_encoder": {
+      "mean_feature_std": 1.3820897896442788,
+      "effective_rank": 1.7563064339350378
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.5224598605787917,
+      "effective_rank": 2.1079954781074752
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6872982983610005,
+      "effective_rank": 1.765707986750231
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6094765551957808,
+      "effective_rank": 1.7406155962620307
+    }
+  },
+  {
+    "epoch": 12,
+    "train_loss": 2.8114961087703705,
+    "match_accuracy": 0.11538462340831757,
+    "eval_loss": 3.228572130203247,
+    "temperature_exp": 6.926267147064209,
+    "wave_encoder": {
+      "mean_feature_std": 2.031254053014434,
+      "effective_rank": 1.3381569760489482
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.4992275550331018,
+      "effective_rank": 1.8060485207839525
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.7163507018929398,
+      "effective_rank": 2.1843165940429943
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5298335911178557,
+      "effective_rank": 1.5775646410163362
+    }
+  },
+  {
+    "epoch": 13,
+    "train_loss": 2.7790064215660095,
+    "match_accuracy": 0.05769231170415878,
+    "eval_loss": 3.6819019317626953,
+    "temperature_exp": 6.565000057220459,
+    "wave_encoder": {
+      "mean_feature_std": 1.5267341696664425,
+      "effective_rank": 2.1644664693942435
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.5473765619969191,
+      "effective_rank": 1.7434920584888811
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6402579290556608,
+      "effective_rank": 1.8345010577739755
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5663467470449711,
+      "effective_rank": 1.4882568922308632
+    }
+  },
+  {
+    "epoch": 14,
+    "train_loss": 2.683866500854492,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 6.056109428405762,
+    "temperature_exp": 8.496347427368164,
+    "wave_encoder": {
+      "mean_feature_std": 1.3446034815283388,
+      "effective_rank": 2.3405875954702045
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.5710320968474251,
+      "effective_rank": 1.8058688857827685
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.664218371297819,
+      "effective_rank": 1.8098653546163372
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5970665109805375,
+      "effective_rank": 1.4958134556942968
+    }
+  },
+  {
+    "epoch": 15,
+    "train_loss": 2.6282801926136017,
+    "match_accuracy": 0.05769231170415878,
+    "eval_loss": 4.134939670562744,
+    "temperature_exp": 7.606306076049805,
+    "wave_encoder": {
+      "mean_feature_std": 1.0931517333986203,
+      "effective_rank": 3.388384164345864
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.591036162768655,
+      "effective_rank": 1.8882840796059248
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6681508060517694,
+      "effective_rank": 2.0830468651679266
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6037349966419917,
+      "effective_rank": 1.5346271786493029
+    }
+  },
+  {
+    "epoch": 16,
+    "train_loss": 2.74149426817894,
+    "match_accuracy": 0.13461539149284363,
+    "eval_loss": 2.5853796005249023,
+    "temperature_exp": 6.624700546264648,
+    "wave_encoder": {
+      "mean_feature_std": 0.976102735399416,
+      "effective_rank": 3.759987755274718
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.609727920353573,
+      "effective_rank": 2.122434985767787
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6083761466528609,
+      "effective_rank": 1.9696471631274446
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5666122493025603,
+      "effective_rank": 1.8383325664797616
+    }
+  },
+  {
+    "epoch": 17,
+    "train_loss": 2.5953927040100098,
+    "match_accuracy": 0.11538462340831757,
+    "eval_loss": 3.1518349647521973,
+    "temperature_exp": 8.73493766784668,
+    "wave_encoder": {
+      "mean_feature_std": 0.9991505783579308,
+      "effective_rank": 3.3219899877441534
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6312390681813027,
+      "effective_rank": 2.256987904952581
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.7038905406340819,
+      "effective_rank": 2.1694740218229405
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6097428686203065,
+      "effective_rank": 2.010448207560288
+    }
+  },
+  {
+    "epoch": 18,
+    "train_loss": 2.663576304912567,
+    "match_accuracy": 0.09615384787321091,
+    "eval_loss": 2.7396602630615234,
+    "temperature_exp": 7.5399909019470215,
+    "wave_encoder": {
+      "mean_feature_std": 0.8853665877481625,
+      "effective_rank": 2.8882207233312553
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.622911313307008,
+      "effective_rank": 2.1221786212343847
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.7008534711615599,
+      "effective_rank": 2.0760561841356657
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5780363573067193,
+      "effective_rank": 1.8210912881468961
+    }
+  },
+  {
+    "epoch": 19,
+    "train_loss": 2.7331111431121826,
+    "match_accuracy": 0.11538461595773697,
+    "eval_loss": 2.8673033714294434,
+    "temperature_exp": 5.320925712585449,
+    "wave_encoder": {
+      "mean_feature_std": 0.8523365510331065,
+      "effective_rank": 3.4301098756743946
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6194615538086852,
+      "effective_rank": 2.0010710325515726
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6743540295961065,
+      "effective_rank": 2.094757356048983
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5774678476908659,
+      "effective_rank": 1.686962091925029
+    }
+  },
+  {
+    "epoch": 20,
+    "train_loss": 2.6415950059890747,
+    "match_accuracy": 0.05769231170415878,
+    "eval_loss": 4.791785717010498,
+    "temperature_exp": 7.161533355712891,
+    "wave_encoder": {
+      "mean_feature_std": 1.0917201507441492,
+      "effective_rank": 2.8204711727893765
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6168890741104349,
+      "effective_rank": 2.062798812564344
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6618061966532638,
+      "effective_rank": 1.8122497074341422
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.573641872495376,
+      "effective_rank": 1.6727822763017242
+    }
+  },
+  {
+    "epoch": 21,
+    "train_loss": 2.598839670419693,
+    "match_accuracy": 0.03846153989434242,
+    "eval_loss": 4.493036270141602,
+    "temperature_exp": 8.766976356506348,
+    "wave_encoder": {
+      "mean_feature_std": 1.375810244337703,
+      "effective_rank": 2.5368357654085902
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6046216017936556,
+      "effective_rank": 2.1551904690004196
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6729617629237036,
+      "effective_rank": 2.0051944273318543
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.5956197781517063,
+      "effective_rank": 1.951411750168322
+    }
+  },
+  {
+    "epoch": 22,
+    "train_loss": 2.5872420966625214,
+    "match_accuracy": 0.11538462340831757,
+    "eval_loss": 3.1950900554656982,
+    "temperature_exp": 7.120061874389648,
+    "wave_encoder": {
+      "mean_feature_std": 1.1385995526349817,
+      "effective_rank": 3.2593926232894725
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6040552768717005,
+      "effective_rank": 2.2044380864225896
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6239519704427801,
+      "effective_rank": 2.0556586320107884
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.676795976980891,
+      "effective_rank": 2.0121485665887477
+    }
+  },
+  {
+    "epoch": 23,
+    "train_loss": 2.6190176606178284,
+    "match_accuracy": 0.01923076994717121,
+    "eval_loss": 4.297893524169922,
+    "temperature_exp": 6.802952766418457,
+    "wave_encoder": {
+      "mean_feature_std": 1.1650707878607576,
+      "effective_rank": 2.89998233768735
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.63710722947704,
+      "effective_rank": 2.2022407036088083
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6434748838606174,
+      "effective_rank": 2.0398591128187062
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6921730013159781,
+      "effective_rank": 1.9057125364941059
+    }
+  },
+  {
+    "epoch": 24,
+    "train_loss": 2.5837279558181763,
+    "match_accuracy": 0.13461539149284363,
+    "eval_loss": 2.7861828804016113,
+    "temperature_exp": 7.907545566558838,
+    "wave_encoder": {
+      "mean_feature_std": 0.9253726951304662,
+      "effective_rank": 3.6769937889993356
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6298454409465732,
+      "effective_rank": 2.2202677923553096
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6713370897080628,
+      "effective_rank": 2.1408945363701806
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6441362427003148,
+      "effective_rank": 2.0268127288759543
+    }
+  },
+  {
+    "epoch": 25,
+    "train_loss": 2.5830861032009125,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 2.739932060241699,
+    "temperature_exp": 7.295861721038818,
+    "wave_encoder": {
+      "mean_feature_std": 0.8272243095944337,
+      "effective_rank": 2.956746721097195
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6202011148728497,
+      "effective_rank": 2.1712665780763265
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6062594983674,
+      "effective_rank": 2.091251968404305
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.639269539029504,
+      "effective_rank": 1.8332668588162202
+    }
+  },
+  {
+    "epoch": 26,
+    "train_loss": 2.6041590571403503,
+    "match_accuracy": 0.13461539149284363,
+    "eval_loss": 2.862635850906372,
+    "temperature_exp": 7.751712799072266,
+    "wave_encoder": {
+      "mean_feature_std": 0.887656292478086,
+      "effective_rank": 3.8277720215452824
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6447021353301184,
+      "effective_rank": 2.3575695376327688
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.656127943400483,
+      "effective_rank": 2.1034443677438595
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6598237850367428,
+      "effective_rank": 2.0927400824021625
+    }
+  },
+  {
+    "epoch": 27,
+    "train_loss": 2.5289785861968994,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 3.298475503921509,
+    "temperature_exp": 9.170400619506836,
+    "wave_encoder": {
+      "mean_feature_std": 0.8989924085179881,
+      "effective_rank": 3.194979026528797
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6940458258806453,
+      "effective_rank": 2.3113135512572565
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6478430766783903,
+      "effective_rank": 2.0977173269465954
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6779722984399759,
+      "effective_rank": 2.107437817897336
+    }
+  },
+  {
+    "epoch": 28,
+    "train_loss": 2.635780394077301,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 3.3827946186065674,
+    "temperature_exp": 6.366347312927246,
+    "wave_encoder": {
+      "mean_feature_std": 1.2412834377936242,
+      "effective_rank": 3.3661679481274644
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6773186606444004,
+      "effective_rank": 2.2914870550742474
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6785841415908909,
+      "effective_rank": 2.0837779712895848
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6753987050284113,
+      "effective_rank": 1.9465635444315508
+    }
+  },
+  {
+    "epoch": 29,
+    "train_loss": 2.6513590812683105,
+    "match_accuracy": 0.05769231170415878,
+    "eval_loss": 3.4989731311798096,
+    "temperature_exp": 5.44993257522583,
+    "wave_encoder": {
+      "mean_feature_std": 1.0285316612475446,
+      "effective_rank": 3.39363912256035
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6710374473497299,
+      "effective_rank": 2.2181702798021896
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.7176252109684715,
+      "effective_rank": 2.109752589875615
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.694439272460281,
+      "effective_rank": 1.8769850836341186
+    }
+  },
+  {
+    "epoch": 30,
+    "train_loss": 2.558019518852234,
+    "match_accuracy": 0.13461539149284363,
+    "eval_loss": 2.8959083557128906,
+    "temperature_exp": 6.959343910217285,
+    "wave_encoder": {
+      "mean_feature_std": 0.8935697843731163,
+      "effective_rank": 3.534486359007325
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6621432888890866,
+      "effective_rank": 2.4477391594402484
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.703242858519697,
+      "effective_rank": 2.058846073091913
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7075804592946169,
+      "effective_rank": 2.0175179866342297
+    }
+  },
+  {
+    "epoch": 31,
+    "train_loss": 2.556222289800644,
+    "match_accuracy": 0.09615384787321091,
+    "eval_loss": 3.028820037841797,
+    "temperature_exp": 7.829637050628662,
+    "wave_encoder": {
+      "mean_feature_std": 1.0377256278913318,
+      "effective_rank": 3.130427687824959
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6762188889257987,
+      "effective_rank": 2.405945799680877
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6598046196481163,
+      "effective_rank": 2.1214347655939134
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6765746384817366,
+      "effective_rank": 1.9649379550510035
+    }
+  },
+  {
+    "epoch": 32,
+    "train_loss": 2.4753693342208862,
+    "match_accuracy": 0.11538461595773697,
+    "eval_loss": 2.850634813308716,
+    "temperature_exp": 8.112634658813477,
+    "wave_encoder": {
+      "mean_feature_std": 1.0738325560108684,
+      "effective_rank": 2.6711243801217535
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6739057748750295,
+      "effective_rank": 2.3477238580554474
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6482859992596193,
+      "effective_rank": 2.1279360986821656
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6438589187058726,
+      "effective_rank": 1.8326133870356447
+    }
+  },
+  {
+    "epoch": 33,
+    "train_loss": 2.5517368018627167,
+    "match_accuracy": 0.07692307978868484,
+    "eval_loss": 3.2285521030426025,
+    "temperature_exp": 8.277727127075195,
+    "wave_encoder": {
+      "mean_feature_std": 0.9253043005804964,
+      "effective_rank": 3.43294479999764
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6748112018694257,
+      "effective_rank": 2.366207797812138
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6497593980231651,
+      "effective_rank": 2.101066369110206
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6807825905512932,
+      "effective_rank": 1.8857706958253488
+    }
+  },
+  {
+    "epoch": 34,
+    "train_loss": 2.550443798303604,
+    "match_accuracy": 0.17307692766189575,
+    "eval_loss": 2.469548225402832,
+    "temperature_exp": 6.983017444610596,
+    "wave_encoder": {
+      "mean_feature_std": 0.8088528579389636,
+      "effective_rank": 3.232234670706737
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.659408170809723,
+      "effective_rank": 2.5522841050201337
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6520182787687693,
+      "effective_rank": 2.1004825145043657
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6585239223932926,
+      "effective_rank": 2.080991579579057
+    }
+  },
+  {
+    "epoch": 35,
+    "train_loss": 2.5725866854190826,
+    "match_accuracy": 0.11538462340831757,
+    "eval_loss": 2.8050179481506348,
+    "temperature_exp": 6.621840000152588,
+    "wave_encoder": {
+      "mean_feature_std": 0.817324692004173,
+      "effective_rank": 3.2232563557279326
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6912078213048429,
+      "effective_rank": 2.6065461216599792
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6549984086302598,
+      "effective_rank": 2.1322800022830393
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6808367677234853,
+      "effective_rank": 2.138068123014338
+    }
+  },
+  {
+    "epoch": 36,
+    "train_loss": 2.512193351984024,
+    "match_accuracy": 0.19230769574642181,
+    "eval_loss": 2.5700316429138184,
+    "temperature_exp": 7.229998588562012,
+    "wave_encoder": {
+      "mean_feature_std": 0.7698690867183847,
+      "effective_rank": 3.183627559099522
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6815685139865592,
+      "effective_rank": 2.6368711689932454
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6424991722285045,
+      "effective_rank": 2.1553064157307036
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6917863637610023,
+      "effective_rank": 2.1485274995496466
+    }
+  },
+  {
+    "epoch": 37,
+    "train_loss": 2.4360127449035645,
+    "match_accuracy": 0.057692307978868484,
+    "eval_loss": 2.9485385417938232,
+    "temperature_exp": 8.423224449157715,
+    "wave_encoder": {
+      "mean_feature_std": 0.7711794593138556,
+      "effective_rank": 3.4780618839229325
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6776826752428166,
+      "effective_rank": 2.62721941897186
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6751384785705652,
+      "effective_rank": 2.159534426569132
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6918218954242115,
+      "effective_rank": 2.10383391981043
+    }
+  },
+  {
+    "epoch": 38,
+    "train_loss": 2.448920339345932,
+    "match_accuracy": 0.17307692766189575,
+    "eval_loss": 2.7360472679138184,
+    "temperature_exp": 8.277063369750977,
+    "wave_encoder": {
+      "mean_feature_std": 0.8210707620144415,
+      "effective_rank": 3.5551702927163458
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6960969976742717,
+      "effective_rank": 2.648607638157642
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.701762458800202,
+      "effective_rank": 2.103594460565014
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6876691385307043,
+      "effective_rank": 2.1371375402373385
+    }
+  },
+  {
+    "epoch": 39,
+    "train_loss": 2.4918183386325836,
+    "match_accuracy": 0.13461539149284363,
+    "eval_loss": 2.9366705417633057,
+    "temperature_exp": 7.443682670593262,
+    "wave_encoder": {
+      "mean_feature_std": 0.8894200097592302,
+      "effective_rank": 3.7812505728469383
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.687908417982745,
+      "effective_rank": 2.745861623967725
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6851486444825781,
+      "effective_rank": 2.1324142016927152
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7067877515108318,
+      "effective_rank": 2.167720365392797
+    }
+  },
+  {
+    "epoch": 40,
+    "train_loss": 2.4069996178150177,
+    "match_accuracy": 0.09615384787321091,
+    "eval_loss": 2.5212419033050537,
+    "temperature_exp": 7.503135681152344,
+    "wave_encoder": {
+      "mean_feature_std": 0.868370631255976,
+      "effective_rank": 3.436011669956408
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6865163528363396,
+      "effective_rank": 2.7605084783569813
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6762422986753409,
+      "effective_rank": 2.116629937337772
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7082036445740968,
+      "effective_rank": 2.1454397829666334
+    }
+  },
+  {
+    "epoch": 41,
+    "train_loss": 2.4873795211315155,
+    "match_accuracy": 0.1538461595773697,
+    "eval_loss": 2.562464714050293,
+    "temperature_exp": 7.743664264678955,
+    "wave_encoder": {
+      "mean_feature_std": 0.8392246367077496,
+      "effective_rank": 3.7535028882606016
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6816570820631422,
+      "effective_rank": 2.7648676663991716
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6886356738764556,
+      "effective_rank": 2.1274149669806492
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6985780958771532,
+      "effective_rank": 2.1007043185556493
+    }
+  },
+  {
+    "epoch": 42,
+    "train_loss": 2.3980874717235565,
+    "match_accuracy": 0.1538461595773697,
+    "eval_loss": 2.564305543899536,
+    "temperature_exp": 8.052008628845215,
+    "wave_encoder": {
+      "mean_feature_std": 0.8306988380756657,
+      "effective_rank": 3.7344274451834756
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6904101920133265,
+      "effective_rank": 2.814078888185478
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6884840721730832,
+      "effective_rank": 2.1691050765418236
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7005886113176418,
+      "effective_rank": 2.1403004886199044
+    }
+  },
+  {
+    "epoch": 43,
+    "train_loss": 2.38738614320755,
+    "match_accuracy": 0.17307692766189575,
+    "eval_loss": 2.4530868530273438,
+    "temperature_exp": 8.389898300170898,
+    "wave_encoder": {
+      "mean_feature_std": 0.7709352687668491,
+      "effective_rank": 3.654878612433526
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6975435155990216,
+      "effective_rank": 2.8537312096088376
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6538284582976148,
+      "effective_rank": 2.168831435602425
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6908756003977566,
+      "effective_rank": 2.1571976025261357
+    }
+  },
+  {
+    "epoch": 44,
+    "train_loss": 2.4383001625537872,
+    "match_accuracy": 0.17307692766189575,
+    "eval_loss": 2.5586342811584473,
+    "temperature_exp": 8.743511199951172,
+    "wave_encoder": {
+      "mean_feature_std": 0.7927646482096375,
+      "effective_rank": 3.939889393685926
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.6971613809248102,
+      "effective_rank": 2.8574394086244572
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6728255028667777,
+      "effective_rank": 2.1380789915552394
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6752609187997426,
+      "effective_rank": 2.1478918455492715
+    }
+  },
+  {
+    "epoch": 45,
+    "train_loss": 2.4507342278957367,
+    "match_accuracy": 0.21153846383094788,
+    "eval_loss": 2.334838390350342,
+    "temperature_exp": 8.69880485534668,
+    "wave_encoder": {
+      "mean_feature_std": 0.7845156442856617,
+      "effective_rank": 3.8440741753127523
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.709060752544598,
+      "effective_rank": 2.8907092193021064
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6766863124336797,
+      "effective_rank": 2.1622038323767296
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6825364790704888,
+      "effective_rank": 2.161803775842481
+    }
+  },
+  {
+    "epoch": 46,
+    "train_loss": 2.374334007501602,
+    "match_accuracy": 0.26923078298568726,
+    "eval_loss": 2.251441240310669,
+    "temperature_exp": 8.623076438903809,
+    "wave_encoder": {
+      "mean_feature_std": 0.7250652663865649,
+      "effective_rank": 3.5834763184622984
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7259905717968191,
+      "effective_rank": 2.889277268070087
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6396956996452285,
+      "effective_rank": 2.1769323560304277
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6973160576496494,
+      "effective_rank": 2.1551656161736106
+    }
+  },
+  {
+    "epoch": 47,
+    "train_loss": 2.3714138865470886,
+    "match_accuracy": 0.1538461595773697,
+    "eval_loss": 2.268782615661621,
+    "temperature_exp": 8.903726577758789,
+    "wave_encoder": {
+      "mean_feature_std": 0.7604558030303652,
+      "effective_rank": 3.6798209708329366
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7282145161775078,
+      "effective_rank": 2.9065029159780833
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6537407208781086,
+      "effective_rank": 2.1895186620887013
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7078744740855991,
+      "effective_rank": 2.1450640835297703
+    }
+  },
+  {
+    "epoch": 48,
+    "train_loss": 2.3508583903312683,
+    "match_accuracy": 0.11538462340831757,
+    "eval_loss": 2.3763957023620605,
+    "temperature_exp": 9.044098854064941,
+    "wave_encoder": {
+      "mean_feature_std": 0.7828010481793355,
+      "effective_rank": 3.637032766581115
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7314875008760426,
+      "effective_rank": 2.9013573975126943
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6780247618914692,
+      "effective_rank": 2.1601462519588766
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7078822997864043,
+      "effective_rank": 2.144082311826451
+    }
+  },
+  {
+    "epoch": 49,
+    "train_loss": 2.4328366219997406,
+    "match_accuracy": 0.11538462340831757,
+    "eval_loss": 2.3315045833587646,
+    "temperature_exp": 9.007142066955566,
+    "wave_encoder": {
+      "mean_feature_std": 0.7944409107994004,
+      "effective_rank": 3.615948515203133
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7293456808619372,
+      "effective_rank": 2.917461204949254
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6847367693681083,
+      "effective_rank": 2.161068394882981
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6981360199651194,
+      "effective_rank": 2.1472365082846374
+    }
+  },
+  {
+    "epoch": 50,
+    "train_loss": 2.3335487842559814,
+    "match_accuracy": 0.19230769574642181,
+    "eval_loss": 2.236584186553955,
+    "temperature_exp": 9.072532653808594,
+    "wave_encoder": {
+      "mean_feature_std": 0.7753906284779881,
+      "effective_rank": 3.684365627694353
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7342990120017897,
+      "effective_rank": 2.9485607235424958
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6873294980748981,
+      "effective_rank": 2.1365154509679503
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6956886220067826,
+      "effective_rank": 2.1650660507517387
+    }
+  },
+  {
+    "epoch": 51,
+    "train_loss": 2.3221972286701202,
+    "match_accuracy": 0.26923078298568726,
+    "eval_loss": 2.2806363105773926,
+    "temperature_exp": 9.181550025939941,
+    "wave_encoder": {
+      "mean_feature_std": 0.7908166041183438,
+      "effective_rank": 3.862828113616985
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7413847551517647,
+      "effective_rank": 2.961215862121485
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6897224978450069,
+      "effective_rank": 2.1222192518004968
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.6994605903848006,
+      "effective_rank": 2.1723627021513825
+    }
+  },
+  {
+    "epoch": 52,
+    "train_loss": 2.3670314848423004,
+    "match_accuracy": 0.2884615659713745,
+    "eval_loss": 2.2615227699279785,
+    "temperature_exp": 9.238903999328613,
+    "wave_encoder": {
+      "mean_feature_std": 0.8077644269362043,
+      "effective_rank": 3.8595743292907283
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7459117958987623,
+      "effective_rank": 2.9722757516989424
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6937642579761668,
+      "effective_rank": 2.137618306654901
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7025909195761606,
+      "effective_rank": 2.180015263867852
+    }
+  },
+  {
+    "epoch": 53,
+    "train_loss": 2.3266803920269012,
+    "match_accuracy": 0.2884615659713745,
+    "eval_loss": 2.2877631187438965,
+    "temperature_exp": 9.298006057739258,
+    "wave_encoder": {
+      "mean_feature_std": 0.8076695095940227,
+      "effective_rank": 3.8682407278353894
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7501877056358848,
+      "effective_rank": 2.978028057110197
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.693026094953761,
+      "effective_rank": 2.1367318784547598
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7065655780551625,
+      "effective_rank": 2.18167431115818
+    }
+  },
+  {
+    "epoch": 54,
+    "train_loss": 2.3347132205963135,
+    "match_accuracy": 0.23076923191547394,
+    "eval_loss": 2.2714807987213135,
+    "temperature_exp": 9.331745147705078,
+    "wave_encoder": {
+      "mean_feature_std": 0.8090074504942455,
+      "effective_rank": 3.8864344279086045
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7505980324696446,
+      "effective_rank": 2.981062486654591
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6950827130620649,
+      "effective_rank": 2.1367279654301523
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7063690621435696,
+      "effective_rank": 2.1840554828475987
+    }
+  },
+  {
+    "epoch": 55,
+    "train_loss": 2.255539834499359,
+    "match_accuracy": 0.21153846383094788,
+    "eval_loss": 2.2646350860595703,
+    "temperature_exp": 9.387788772583008,
+    "wave_encoder": {
+      "mean_feature_std": 0.7826210888761334,
+      "effective_rank": 3.8857410692332928
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7537093764802967,
+      "effective_rank": 2.9805050035739065
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6929899369405641,
+      "effective_rank": 2.135779165122671
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7072180971329104,
+      "effective_rank": 2.184245224050082
+    }
+  },
+  {
+    "epoch": 56,
+    "train_loss": 2.318203628063202,
+    "match_accuracy": 0.19230769574642181,
+    "eval_loss": 2.281662702560425,
+    "temperature_exp": 9.422821998596191,
+    "wave_encoder": {
+      "mean_feature_std": 0.7944102429434491,
+      "effective_rank": 3.9008158145964207
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7556815463792382,
+      "effective_rank": 2.9795104359263376
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6936905670187516,
+      "effective_rank": 2.142766686886122
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7077872512884613,
+      "effective_rank": 2.1838157620935887
+    }
+  },
+  {
+    "epoch": 57,
+    "train_loss": 2.3688297867774963,
+    "match_accuracy": 0.23076924681663513,
+    "eval_loss": 2.275759220123291,
+    "temperature_exp": 9.423629760742188,
+    "wave_encoder": {
+      "mean_feature_std": 0.7978439443527983,
+      "effective_rank": 3.8583464717774567
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7574643288227576,
+      "effective_rank": 2.980342183524891
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6938280276787039,
+      "effective_rank": 2.146955728942563
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7085984516947498,
+      "effective_rank": 2.1841212873699836
+    }
+  },
+  {
+    "epoch": 58,
+    "train_loss": 2.3220912516117096,
+    "match_accuracy": 0.26923078298568726,
+    "eval_loss": 2.25376033782959,
+    "temperature_exp": 9.425917625427246,
+    "wave_encoder": {
+      "mean_feature_std": 0.7788099901102996,
+      "effective_rank": 3.828193557412343
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7591002178092494,
+      "effective_rank": 2.98170178208229
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6928549472719991,
+      "effective_rank": 2.1412328364934283
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7093008182209083,
+      "effective_rank": 2.1853391021698143
+    }
+  },
+  {
+    "epoch": 59,
+    "train_loss": 2.311781942844391,
+    "match_accuracy": 0.21153846383094788,
+    "eval_loss": 2.262422561645508,
+    "temperature_exp": 9.427360534667969,
+    "wave_encoder": {
+      "mean_feature_std": 0.7972359521549685,
+      "effective_rank": 3.889825469299351
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.760196135556922,
+      "effective_rank": 2.982690212106632
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6941352980590364,
+      "effective_rank": 2.1428581806314906
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.7096315471577428,
+      "effective_rank": 2.1858028436378025
+    }
+  },
+  {
+    "epoch": 60,
+    "train_loss": 2.3733366429805756,
+    "match_accuracy": 0.26923078298568726,
+    "eval_loss": 2.2539024353027344,
+    "temperature_exp": 9.427140235900879,
+    "wave_encoder": {
+      "mean_feature_std": 0.7900403887287062,
+      "effective_rank": 3.8601209145082493
+    },
+    "spec_encoder": {
+      "mean_feature_std": 0.7606841295655802,
+      "effective_rank": 2.9831284890753285
+    },
+    "wave_projection": {
+      "mean_feature_std": 0.6945822495198049,
+      "effective_rank": 2.143537162748887
+    },
+    "spec_projection": {
+      "mean_feature_std": 0.709684285265197,
+      "effective_rank": 2.1861582821147083
+    }
+  }
+]

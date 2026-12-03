@@ -1,0 +1,23 @@
+{
+  "device": "mps",
+  "rows": [
+    {
+      "pretrain": "original",
+      "support": 0,
+      "seed": 1,
+      "different_tensors": 0,
+      "tensors": 314,
+      "different_predictions": 0,
+      "prediction_count": 10800
+    },
+    {
+      "pretrain": "individual",
+      "support": 0,
+      "seed": 1,
+      "different_tensors": 0,
+      "tensors": 314,
+      "different_predictions": 0,
+      "prediction_count": 10800
+    }
+  ]
+}

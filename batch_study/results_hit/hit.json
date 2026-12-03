@@ -1,0 +1,1485 @@
+{
+  "device": "mps",
+  "results": [
+    {
+      "seed": 1,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 68.20746527777777,
+      "accuracy": 0.69,
+      "macro_f1": 0.6661698641300358,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          90,
+          9,
+          1
+        ],
+        [
+          2,
+          36,
+          59,
+          3
+        ],
+        [
+          0,
+          30,
+          43,
+          27
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 15,
+      "validation_batch_mean_pct": 85.72048611111111,
+      "accuracy": 0.89,
+      "macro_f1": 0.8893219123398152,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          98,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          76,
+          24
+        ],
+        [
+          0,
+          6,
+          12,
+          82
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 38,
+      "validation_batch_mean_pct": 77.66927083333333,
+      "accuracy": 0.8,
+      "macro_f1": 0.7963188431938433,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          91,
+          3,
+          6
+        ],
+        [
+          0,
+          10,
+          68,
+          22
+        ],
+        [
+          0,
+          23,
+          16,
+          61
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 36,
+      "validation_batch_mean_pct": 87.45659722222223,
+      "accuracy": 0.91,
+      "macro_f1": 0.9099069908750324,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          94,
+          5,
+          1
+        ],
+        [
+          0,
+          5,
+          91,
+          4
+        ],
+        [
+          0,
+          18,
+          3,
+          79
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "random",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 39,
+      "validation_batch_mean_pct": 62.478298611111114,
+      "accuracy": 0.6575,
+      "macro_f1": 0.6506068316531542,
+      "confusion": [
+        [
+          82,
+          18,
+          0,
+          0
+        ],
+        [
+          1,
+          57,
+          30,
+          12
+        ],
+        [
+          1,
+          9,
+          88,
+          2
+        ],
+        [
+          0,
+          30,
+          34,
+          36
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "random",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 37,
+      "validation_batch_mean_pct": 81.77083333333333,
+      "accuracy": 0.8325,
+      "macro_f1": 0.8308951584813654,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          73,
+          4,
+          22
+        ],
+        [
+          1,
+          5,
+          90,
+          4
+        ],
+        [
+          1,
+          20,
+          9,
+          70
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 8,
+      "validation_batch_mean_pct": 33.74565972222222,
+      "accuracy": 0.3975,
+      "macro_f1": 0.33779461279461276,
+      "confusion": [
+        [
+          59,
+          31,
+          10,
+          0
+        ],
+        [
+          9,
+          65,
+          26,
+          0
+        ],
+        [
+          27,
+          38,
+          35,
+          0
+        ],
+        [
+          25,
+          36,
+          39,
+          0
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 0.9975,
+      "macro_f1": 0.9974999374984375,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 39,
+      "validation_batch_mean_pct": 62.84722222222222,
+      "accuracy": 0.675,
+      "macro_f1": 0.6376003078362898,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          3,
+          0
+        ],
+        [
+          0,
+          84,
+          16,
+          0
+        ],
+        [
+          16,
+          24,
+          3,
+          57
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 37,
+      "validation_batch_mean_pct": 80.83767361111111,
+      "accuracy": 0.85,
+      "macro_f1": 0.8487567583750115,
+      "confusion": [
+        [
+          95,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          96,
+          2,
+          2
+        ],
+        [
+          0,
+          26,
+          73,
+          1
+        ],
+        [
+          17,
+          7,
+          0,
+          76
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 80.79427083333333,
+      "accuracy": 0.82,
+      "macro_f1": 0.8205092036814726,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          83,
+          9,
+          8
+        ],
+        [
+          0,
+          1,
+          76,
+          23
+        ],
+        [
+          0,
+          12,
+          19,
+          69
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 39,
+      "validation_batch_mean_pct": 86.84895833333333,
+      "accuracy": 0.92,
+      "macro_f1": 0.920366431071159,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          95,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          98,
+          2
+        ],
+        [
+          0,
+          0,
+          25,
+          75
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "random",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 41.40625,
+      "accuracy": 0.3975,
+      "macro_f1": 0.3740690179243059,
+      "confusion": [
+        [
+          18,
+          11,
+          2,
+          69
+        ],
+        [
+          0,
+          31,
+          63,
+          6
+        ],
+        [
+          0,
+          20,
+          75,
+          5
+        ],
+        [
+          2,
+          20,
+          43,
+          35
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "random",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 35,
+      "validation_batch_mean_pct": 92.10069444444444,
+      "accuracy": 0.9475,
+      "macro_f1": 0.9470724608590928,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          86,
+          7
+        ],
+        [
+          0,
+          5,
+          2,
+          93
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 18,
+      "validation_batch_mean_pct": 33.224826388888886,
+      "accuracy": 0.3375,
+      "macro_f1": 0.24360019671791688,
+      "confusion": [
+        [
+          55,
+          0,
+          44,
+          1
+        ],
+        [
+          8,
+          0,
+          92,
+          0
+        ],
+        [
+          20,
+          0,
+          80,
+          0
+        ],
+        [
+          5,
+          0,
+          95,
+          0
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 0.9975,
+      "macro_f1": 0.9974999374984375,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 57.2265625,
+      "accuracy": 0.565,
+      "macro_f1": 0.5450693012947746,
+      "confusion": [
+        [
+          44,
+          0,
+          0,
+          56
+        ],
+        [
+          0,
+          97,
+          3,
+          0
+        ],
+        [
+          0,
+          73,
+          27,
+          0
+        ],
+        [
+          0,
+          8,
+          34,
+          58
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 67.68663194444444,
+      "accuracy": 0.7325,
+      "macro_f1": 0.6927506232288018,
+      "confusion": [
+        [
+          99,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          83,
+          16,
+          1
+        ],
+        [
+          0,
+          5,
+          92,
+          3
+        ],
+        [
+          0,
+          32,
+          49,
+          19
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 36,
+      "validation_batch_mean_pct": 79.07986111111111,
+      "accuracy": 0.8325,
+      "macro_f1": 0.8283999563384065,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          88,
+          11,
+          1
+        ],
+        [
+          1,
+          15,
+          81,
+          3
+        ],
+        [
+          20,
+          15,
+          1,
+          64
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 39,
+      "validation_batch_mean_pct": 75.32552083333333,
+      "accuracy": 0.8,
+      "macro_f1": 0.7819425656103244,
+      "confusion": [
+        [
+          97,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          94,
+          6,
+          0
+        ],
+        [
+          0,
+          9,
+          91,
+          0
+        ],
+        [
+          0,
+          21,
+          41,
+          38
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "random",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 32.400173611111114,
+      "accuracy": 0.37,
+      "macro_f1": 0.3444176092471318,
+      "confusion": [
+        [
+          22,
+          0,
+          67,
+          11
+        ],
+        [
+          1,
+          81,
+          14,
+          4
+        ],
+        [
+          2,
+          68,
+          24,
+          6
+        ],
+        [
+          3,
+          65,
+          11,
+          21
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "random",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 39,
+      "validation_batch_mean_pct": 77.06163194444444,
+      "accuracy": 0.7925,
+      "macro_f1": 0.7858969655252916,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          85,
+          13,
+          2
+        ],
+        [
+          0,
+          11,
+          88,
+          1
+        ],
+        [
+          1,
+          3,
+          52,
+          44
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 11,
+      "validation_batch_mean_pct": 30.46875,
+      "accuracy": 0.2675,
+      "macro_f1": 0.17833098678749465,
+      "confusion": [
+        [
+          0,
+          27,
+          72,
+          1
+        ],
+        [
+          0,
+          36,
+          64,
+          0
+        ],
+        [
+          0,
+          29,
+          70,
+          1
+        ],
+        [
+          0,
+          40,
+          59,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 0.9975,
+      "macro_f1": 0.9974999374984375,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          99
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 91.75347222222223,
+      "accuracy": 0.9375,
+      "macro_f1": 0.9370659593465158,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          87,
+          2
+        ],
+        [
+          7,
+          4,
+          1,
+          88
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 28,
+      "validation_batch_mean_pct": 44.85677083333333,
+      "accuracy": 0.3525,
+      "macro_f1": 0.27008650389289574,
+      "confusion": [
+        [
+          2,
+          0,
+          89,
+          9
+        ],
+        [
+          13,
+          11,
+          43,
+          33
+        ],
+        [
+          1,
+          0,
+          97,
+          2
+        ],
+        [
+          9,
+          8,
+          52,
+          31
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 33,
+      "validation_batch_mean_pct": 89.08420138888889,
+      "accuracy": 0.9225,
+      "macro_f1": 0.9205253896430367,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          95,
+          3
+        ],
+        [
+          4,
+          9,
+          10,
+          77
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 35,
+      "validation_batch_mean_pct": 67.86024305555556,
+      "accuracy": 0.6675,
+      "macro_f1": 0.6485076481871033,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          64,
+          14
+        ],
+        [
+          0,
+          13,
+          83,
+          4
+        ],
+        [
+          1,
+          14,
+          23,
+          62
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "random",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 65.36458333333333,
+      "accuracy": 0.665,
+      "macro_f1": 0.6084280874163499,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          78,
+          8
+        ],
+        [
+          0,
+          0,
+          99,
+          1
+        ],
+        [
+          37,
+          0,
+          10,
+          53
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "random",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 75.0,
+      "accuracy": 0.77,
+      "macro_f1": 0.7567958660014351,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          80,
+          9,
+          4
+        ],
+        [
+          8,
+          0,
+          87,
+          5
+        ],
+        [
+          14,
+          2,
+          43,
+          41
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 24,
+      "validation_batch_mean_pct": 32.57378472222222,
+      "accuracy": 0.2725,
+      "macro_f1": 0.15647273413612595,
+      "confusion": [
+        [
+          2,
+          0,
+          93,
+          5
+        ],
+        [
+          2,
+          1,
+          69,
+          28
+        ],
+        [
+          2,
+          0,
+          96,
+          2
+        ],
+        [
+          3,
+          0,
+          87,
+          10
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 0.995,
+      "macro_f1": 0.9950121896611772,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          99
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "concentrated",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 18,
+      "validation_batch_mean_pct": 56.380208333333336,
+      "accuracy": 0.585,
+      "macro_f1": 0.5777228492018902,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          38,
+          58,
+          4
+        ],
+        [
+          0,
+          30,
+          27,
+          43
+        ],
+        [
+          1,
+          27,
+          3,
+          69
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "mixed",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 38,
+      "validation_batch_mean_pct": 52.734375,
+      "accuracy": 0.595,
+      "macro_f1": 0.5672121983272581,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          74,
+          26,
+          0
+        ],
+        [
+          0,
+          65,
+          35,
+          0
+        ],
+        [
+          38,
+          33,
+          0,
+          29
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "concentrated",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 37,
+      "validation_batch_mean_pct": 96.89670138888889,
+      "accuracy": 0.9675,
+      "macro_f1": 0.9673112877790242,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          96,
+          4
+        ],
+        [
+          0,
+          2,
+          7,
+          91
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "mixed",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 90.4296875,
+      "accuracy": 0.9425,
+      "macro_f1": 0.9419873490382342,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          87,
+          8
+        ],
+        [
+          0,
+          0,
+          10,
+          90
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "random",
+      "attention": "batch",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 73.37239583333333,
+      "accuracy": 0.795,
+      "macro_f1": 0.7824602715279438,
+      "confusion": [
+        [
+          99,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          79,
+          20,
+          0
+        ],
+        [
+          0,
+          8,
+          92,
+          0
+        ],
+        [
+          37,
+          15,
+          0,
+          48
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "random",
+      "attention": "individual",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 85.69878472222223,
+      "accuracy": 0.88,
+      "macro_f1": 0.8769229453796683,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          1,
+          11,
+          88,
+          0
+        ],
+        [
+          1,
+          0,
+          35,
+          64
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "random_initialization",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 15,
+      "validation_batch_mean_pct": 27.69097222222222,
+      "accuracy": 0.2525,
+      "macro_f1": 0.16716912873078082,
+      "confusion": [
+        [
+          0,
+          40,
+          60,
+          0
+        ],
+        [
+          0,
+          42,
+          58,
+          0
+        ],
+        [
+          0,
+          41,
+          59,
+          0
+        ],
+        [
+          0,
+          56,
+          44,
+          0
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "mode": "author_weight",
+      "attention": "control",
+      "target": "HITBearing/load0",
+      "train_per_class": 5,
+      "best_epoch": 40,
+      "validation_batch_mean_pct": 100.0,
+      "accuracy": 0.995,
+      "macro_f1": 0.994999499949995,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          98
+        ]
+      ]
+    }
+  ]
+}

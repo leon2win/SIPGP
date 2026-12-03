@@ -1,0 +1,43 @@
+{
+  "device": "mps",
+  "torch": "2.15.0",
+  "protocol_sha256": "5ddf6b40615728aee8f9b719977b34d29e335d041c43f1dac3a0a3e94f599d74",
+  "weights": [
+    {
+      "support": 0,
+      "seed": 1,
+      "path": "results_attention_pool_fusion/weights/0_1.pth",
+      "sha256": "31dc3e16797a5cf0f24050d7c7e1ba03ae7fd15457b062972f6511ed3c1443d4"
+    },
+    {
+      "support": 0,
+      "seed": 2,
+      "path": "results_attention_pool_fusion/weights/0_2.pth",
+      "sha256": "b96140c8a9751bccb78371b59f599adb5c4107ce7b0ddeb1f8f36a1e10ab3c94"
+    },
+    {
+      "support": 0,
+      "seed": 3,
+      "path": "results_attention_pool_fusion/weights/0_3.pth",
+      "sha256": "e0daa09ba81e0330ff677ab54500a1322f3addbaa09f7ef62294d240b59c8e71"
+    },
+    {
+      "support": 1,
+      "seed": 1,
+      "path": "results_attention_pool_fusion/weights/1_1.pth",
+      "sha256": "17c7fef07a576e0ca129f853397be0b5988f76472ea1114309b17104f438b270"
+    },
+    {
+      "support": 1,
+      "seed": 2,
+      "path": "results_attention_pool_fusion/weights/1_2.pth",
+      "sha256": "12f4320601c2dae62eeff476f80c4b1ab3e1ebe1c85897a7ac1829b628f0e0b1"
+    },
+    {
+      "support": 1,
+      "seed": 3,
+      "path": "results_attention_pool_fusion/weights/1_3.pth",
+      "sha256": "f3f8fe4e749f8004ae0daaea93a69272a70c6cfddd1235ceb4632c04e3dd8d19"
+    }
+  ]
+}

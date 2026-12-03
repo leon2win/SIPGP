@@ -1,0 +1,1625 @@
+{
+  "device": "mps",
+  "results": [
+    {
+      "target": "HUSTBearing",
+      "seed": 1,
+      "method": "original",
+      "accuracy": 0.668,
+      "best_epoch": 38,
+      "val_batch_mean": 0.6895811855792999,
+      "confusion": [
+        [
+          32,
+          0,
+          49,
+          0,
+          19
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          73,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          5,
+          22,
+          22,
+          22,
+          29
+        ]
+      ],
+      "checkpoint_sha256": "ca9122ace6e9eec3a299a7d835dbd83263345edd3a82c21893d3ab8763f028fb"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 1,
+      "method": "individual",
+      "accuracy": 0.954,
+      "best_epoch": 40,
+      "val_batch_mean": 0.938524603843689,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          99,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          97,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          11,
+          81
+        ]
+      ],
+      "checkpoint_sha256": "b733912d40eb1e0ef3ade9651e754c4350c32f2de9a01c35ab98f77e7adab1ae"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 1,
+      "method": "record",
+      "accuracy": 0.89,
+      "best_epoch": 33,
+      "val_batch_mean": 0.8814356923103333,
+      "confusion": [
+        [
+          98,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          87,
+          10,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          92,
+          6
+        ],
+        [
+          0,
+          0,
+          18,
+          14,
+          68
+        ]
+      ],
+      "checkpoint_sha256": "b3b5ce7499a1a27b90231ff1f107609e26e94736e1595dbfa666dcaf4f262afc"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 1,
+      "method": "random",
+      "accuracy": 0.946,
+      "best_epoch": 31,
+      "val_batch_mean": 0.9569672048091888,
+      "confusion": [
+        [
+          97,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          91,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          6,
+          85
+        ]
+      ],
+      "checkpoint_sha256": "c19c72f28dc11394d16b71840ecbf2fdf55978c52c909995e3247ecddd026711"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 2,
+      "method": "original",
+      "accuracy": 0.748,
+      "best_epoch": 31,
+      "val_batch_mean": 0.7841636836528778,
+      "confusion": [
+        [
+          47,
+          0,
+          20,
+          0,
+          33
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          83,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          98,
+          0
+        ],
+        [
+          5,
+          25,
+          10,
+          14,
+          46
+        ]
+      ],
+      "checkpoint_sha256": "7ed1cb840156bb79c928184eae73355b7eccc3dd8500a23c343a1253765e1e9e"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 2,
+      "method": "individual",
+      "accuracy": 0.904,
+      "best_epoch": 40,
+      "val_batch_mean": 0.9265176653862,
+      "confusion": [
+        [
+          98,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          92,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          9,
+          18,
+          11,
+          62
+        ]
+      ],
+      "checkpoint_sha256": "028cd98bd0734ea3e9531102948fc00a2389aaf42f1d0b7abd3a16966a352ab7"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 2,
+      "method": "record",
+      "accuracy": 0.702,
+      "best_epoch": 25,
+      "val_batch_mean": 0.7404585182666779,
+      "confusion": [
+        [
+          59,
+          0,
+          33,
+          0,
+          8
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          27,
+          0,
+          65,
+          0,
+          8
+        ],
+        [
+          1,
+          0,
+          0,
+          99,
+          0
+        ],
+        [
+          3,
+          24,
+          29,
+          16,
+          28
+        ]
+      ],
+      "checkpoint_sha256": "c3cf0ba872c034cc2b7909b1cb3c8f86e9ff35e58f980b9fc80db3919348f1be"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 2,
+      "method": "random",
+      "accuracy": 0.666,
+      "best_epoch": 40,
+      "val_batch_mean": 0.6804239153862,
+      "confusion": [
+        [
+          34,
+          0,
+          54,
+          0,
+          12
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          70,
+          1,
+          11
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          3,
+          37,
+          9,
+          22,
+          29
+        ]
+      ],
+      "checkpoint_sha256": "c59918854dc669597db9808fc6748c95b3b3807ebf5de8fdfb9a0f0a7f714d3f"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 3,
+      "method": "original",
+      "accuracy": 0.89,
+      "best_epoch": 40,
+      "val_batch_mean": 0.8872950673103333,
+      "confusion": [
+        [
+          99,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          10,
+          70,
+          2
+        ],
+        [
+          0,
+          0,
+          5,
+          19,
+          76
+        ]
+      ],
+      "checkpoint_sha256": "964cdb8574cba73133523ffa1ffcea4da362c8caa1b71e85ac871e9871f59fae"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 3,
+      "method": "individual",
+      "accuracy": 0.932,
+      "best_epoch": 30,
+      "val_batch_mean": 0.8954918086528778,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          97,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          1,
+          10,
+          20,
+          69
+        ]
+      ],
+      "checkpoint_sha256": "d0198e24df7bb9240360d41cc8b9c4770e7f79b96b416747ecae4712647e6bb3"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 3,
+      "method": "record",
+      "accuracy": 0.866,
+      "best_epoch": 35,
+      "val_batch_mean": 0.922803521156311,
+      "confusion": [
+        [
+          99,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          0,
+          76,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          3,
+          85,
+          0
+        ],
+        [
+          2,
+          12,
+          13,
+          0,
+          73
+        ]
+      ],
+      "checkpoint_sha256": "281ecf1b354358e63c2c6732bd8ba33a5d4a34c846105c3e17ff643c887cb3dc"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 3,
+      "method": "random",
+      "accuracy": 0.758,
+      "best_epoch": 32,
+      "val_batch_mean": 0.7811859548091888,
+      "confusion": [
+        [
+          77,
+          0,
+          23,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          0,
+          74,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          2,
+          26,
+          27,
+          17,
+          28
+        ]
+      ],
+      "checkpoint_sha256": "8924e57af9888912779a4cd6396dc6729e9dd73c15120546d1044e9e66acb0e5"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 4,
+      "method": "original",
+      "accuracy": 0.704,
+      "best_epoch": 40,
+      "val_batch_mean": 0.6853867769241333,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          80,
+          0,
+          17
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          96
+        ],
+        [
+          1,
+          0,
+          27,
+          0,
+          72
+        ]
+      ],
+      "checkpoint_sha256": "fd828ad902bb73998f1f3a99a396c4d24df06fd39fae0e938715d6b94f55ec2b"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 4,
+      "method": "individual",
+      "accuracy": 0.894,
+      "best_epoch": 34,
+      "val_batch_mean": 0.9467213153839111,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          26,
+          0,
+          74,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          11,
+          9,
+          7,
+          73
+        ]
+      ],
+      "checkpoint_sha256": "3adfbeaee84bbb6fd26e963b4f13ade8d067366c93c408058985f2c00500b0a5"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 4,
+      "method": "record",
+      "accuracy": 0.754,
+      "best_epoch": 27,
+      "val_batch_mean": 0.8319031894207001,
+      "confusion": [
+        [
+          50,
+          0,
+          47,
+          0,
+          3
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          27,
+          0,
+          73,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          99,
+          0
+        ],
+        [
+          2,
+          21,
+          10,
+          12,
+          55
+        ]
+      ],
+      "checkpoint_sha256": "676040bafffef1535ea26e434e70e0a6b7b101ead5684f7502b4f3d797b9c01a"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 4,
+      "method": "random",
+      "accuracy": 0.84,
+      "best_epoch": 29,
+      "val_batch_mean": 0.8372182250022888,
+      "confusion": [
+        [
+          89,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          92,
+          8,
+          0
+        ],
+        [
+          1,
+          0,
+          26,
+          73,
+          0
+        ],
+        [
+          0,
+          0,
+          15,
+          19,
+          66
+        ]
+      ],
+      "checkpoint_sha256": "b63036ef7111acd9f1bda26b0a88ea5daea23f0c21df986cbb2f6915f34517ab"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 5,
+      "method": "original",
+      "accuracy": 0.744,
+      "best_epoch": 35,
+      "val_batch_mean": 0.8127881586551666,
+      "confusion": [
+        [
+          68,
+          0,
+          18,
+          0,
+          14
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          67,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          3,
+          24,
+          22,
+          14,
+          37
+        ]
+      ],
+      "checkpoint_sha256": "e4a56bc2371b705370d4b69412569927f857a28d73a1685bd047d132e1fde987"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 5,
+      "method": "individual",
+      "accuracy": 0.84,
+      "best_epoch": 32,
+      "val_batch_mean": 0.9387167096138,
+      "confusion": [
+        [
+          97,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          41,
+          0,
+          59,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          1,
+          13,
+          13,
+          9,
+          64
+        ]
+      ],
+      "checkpoint_sha256": "65b4476ef4a63d31dae6559162013d26a88b7f0662442c7c849c5c2052522978"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 5,
+      "method": "record",
+      "accuracy": 0.708,
+      "best_epoch": 40,
+      "val_batch_mean": 0.7622950673103333,
+      "confusion": [
+        [
+          76,
+          0,
+          6,
+          18,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          14,
+          86,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          8,
+          16,
+          12,
+          64
+        ]
+      ],
+      "checkpoint_sha256": "0b9e5698aa3896aa8709469c7af22fb89cbaca911584ada2d935ddd381dd015e"
+    },
+    {
+      "target": "HUSTBearing",
+      "seed": 5,
+      "method": "random",
+      "accuracy": 0.722,
+      "best_epoch": 31,
+      "val_batch_mean": 0.7247374355792999,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          3,
+          13,
+          2,
+          21,
+          61
+        ]
+      ],
+      "checkpoint_sha256": "9bbd099f10e73e9c0fdf2d343f1fc3e80d917c5e2486981371c676787af1ae3c"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 1,
+      "method": "original",
+      "accuracy": 0.91,
+      "best_epoch": 34,
+      "val_batch_mean": 0.892578125,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          85,
+          3,
+          12
+        ],
+        [
+          0,
+          17,
+          83,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          96
+        ]
+      ],
+      "checkpoint_sha256": "ca9122ace6e9eec3a299a7d835dbd83263345edd3a82c21893d3ab8763f028fb"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 1,
+      "method": "individual",
+      "accuracy": 0.9875,
+      "best_epoch": 26,
+      "val_batch_mean": 0.9930555522441864,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          98,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          97
+        ]
+      ],
+      "checkpoint_sha256": "b733912d40eb1e0ef3ade9651e754c4350c32f2de9a01c35ab98f77e7adab1ae"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 1,
+      "method": "record",
+      "accuracy": 0.9975,
+      "best_epoch": 19,
+      "val_batch_mean": 0.9926215410232544,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          99,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "b3b5ce7499a1a27b90231ff1f107609e26e94736e1595dbfa666dcaf4f262afc"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 1,
+      "method": "random",
+      "accuracy": 0.9775,
+      "best_epoch": 40,
+      "val_batch_mean": 0.958984375,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          94,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          99,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          98
+        ]
+      ],
+      "checkpoint_sha256": "c19c72f28dc11394d16b71840ecbf2fdf55978c52c909995e3247ecddd026711"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 2,
+      "method": "original",
+      "accuracy": 0.925,
+      "best_epoch": 22,
+      "val_batch_mean": 0.9535590410232544,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          75,
+          9,
+          16
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "7ed1cb840156bb79c928184eae73355b7eccc3dd8500a23c343a1253765e1e9e"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 2,
+      "method": "individual",
+      "accuracy": 0.97,
+      "best_epoch": 32,
+      "val_batch_mean": 0.9813368022441864,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          99,
+          1,
+          0
+        ],
+        [
+          0,
+          11,
+          89,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "028cd98bd0734ea3e9531102948fc00a2389aaf42f1d0b7abd3a16966a352ab7"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 2,
+      "method": "record",
+      "accuracy": 0.815,
+      "best_epoch": 28,
+      "val_batch_mean": 0.8413628339767456,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          43,
+          9,
+          48
+        ],
+        [
+          0,
+          10,
+          88,
+          2
+        ],
+        [
+          0,
+          5,
+          0,
+          95
+        ]
+      ],
+      "checkpoint_sha256": "c3cf0ba872c034cc2b7909b1cb3c8f86e9ff35e58f980b9fc80db3919348f1be"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 2,
+      "method": "random",
+      "accuracy": 0.745,
+      "best_epoch": 40,
+      "val_batch_mean": 0.7528211772441864,
+      "confusion": [
+        [
+          88,
+          0,
+          12,
+          0
+        ],
+        [
+          2,
+          44,
+          4,
+          50
+        ],
+        [
+          19,
+          8,
+          73,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "c59918854dc669597db9808fc6748c95b3b3807ebf5de8fdfb9a0f0a7f714d3f"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 3,
+      "method": "original",
+      "accuracy": 0.9775,
+      "best_epoch": 35,
+      "val_batch_mean": 0.9813368022441864,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          97,
+          3
+        ],
+        [
+          0,
+          0,
+          6,
+          94
+        ]
+      ],
+      "checkpoint_sha256": "964cdb8574cba73133523ffa1ffcea4da362c8caa1b71e85ac871e9871f59fae"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 3,
+      "method": "individual",
+      "accuracy": 0.9925,
+      "best_epoch": 40,
+      "val_batch_mean": 0.9891493022441864,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          97
+        ]
+      ],
+      "checkpoint_sha256": "d0198e24df7bb9240360d41cc8b9c4770e7f79b96b416747ecae4712647e6bb3"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 3,
+      "method": "record",
+      "accuracy": 0.8725,
+      "best_epoch": 40,
+      "val_batch_mean": 0.8478732705116272,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          99,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          82,
+          12
+        ],
+        [
+          0,
+          7,
+          25,
+          68
+        ]
+      ],
+      "checkpoint_sha256": "281ecf1b354358e63c2c6732bd8ba33a5d4a34c846105c3e17ff643c887cb3dc"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 3,
+      "method": "random",
+      "accuracy": 0.7425,
+      "best_epoch": 27,
+      "val_batch_mean": 0.7610677182674408,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          75,
+          11,
+          14
+        ],
+        [
+          0,
+          46,
+          29,
+          25
+        ],
+        [
+          0,
+          5,
+          2,
+          93
+        ]
+      ],
+      "checkpoint_sha256": "8924e57af9888912779a4cd6396dc6729e9dd73c15120546d1044e9e66acb0e5"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 4,
+      "method": "original",
+      "accuracy": 0.9875,
+      "best_epoch": 25,
+      "val_batch_mean": 0.9945746660232544,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          98,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          97
+        ]
+      ],
+      "checkpoint_sha256": "fd828ad902bb73998f1f3a99a396c4d24df06fd39fae0e938715d6b94f55ec2b"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 4,
+      "method": "individual",
+      "accuracy": 1.0,
+      "best_epoch": 31,
+      "val_batch_mean": 0.994140625,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "3adfbeaee84bbb6fd26e963b4f13ade8d067366c93c408058985f2c00500b0a5"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 4,
+      "method": "record",
+      "accuracy": 0.93,
+      "best_epoch": 21,
+      "val_batch_mean": 0.9572482705116272,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          82,
+          10,
+          8
+        ],
+        [
+          0,
+          2,
+          98,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          92
+        ]
+      ],
+      "checkpoint_sha256": "676040bafffef1535ea26e434e70e0a6b7b101ead5684f7502b4f3d797b9c01a"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 4,
+      "method": "random",
+      "accuracy": 0.965,
+      "best_epoch": 40,
+      "val_batch_mean": 0.9507378339767456,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          3,
+          0
+        ],
+        [
+          0,
+          6,
+          93,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          96
+        ]
+      ],
+      "checkpoint_sha256": "b63036ef7111acd9f1bda26b0a88ea5daea23f0c21df986cbb2f6915f34517ab"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 5,
+      "method": "original",
+      "accuracy": 0.8525,
+      "best_epoch": 30,
+      "val_batch_mean": 0.8739149272441864,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          61,
+          37,
+          1
+        ],
+        [
+          4,
+          14,
+          82,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          98
+        ]
+      ],
+      "checkpoint_sha256": "e4a56bc2371b705370d4b69412569927f857a28d73a1685bd047d132e1fde987"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 5,
+      "method": "individual",
+      "accuracy": 0.9725,
+      "best_epoch": 23,
+      "val_batch_mean": 0.9568142294883728,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          94,
+          4,
+          2
+        ],
+        [
+          0,
+          3,
+          97,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          98
+        ]
+      ],
+      "checkpoint_sha256": "65b4476ef4a63d31dae6559162013d26a88b7f0662442c7c849c5c2052522978"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 5,
+      "method": "record",
+      "accuracy": 0.9975,
+      "best_epoch": 40,
+      "val_batch_mean": 0.9906684160232544,
+      "confusion": [
+        [
+          99,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100
+        ]
+      ],
+      "checkpoint_sha256": "0b9e5698aa3896aa8709469c7af22fb89cbaca911584ada2d935ddd381dd015e"
+    },
+    {
+      "target": "HITBearing",
+      "seed": 5,
+      "method": "random",
+      "accuracy": 0.95,
+      "best_epoch": 34,
+      "val_batch_mean": 0.9537760317325592,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          82,
+          16
+        ],
+        [
+          0,
+          0,
+          2,
+          98
+        ]
+      ],
+      "checkpoint_sha256": "9bbd099f10e73e9c0fdf2d343f1fc3e80d917c5e2486981371c676787af1ae3c"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "device": "mps",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "stage": "test_only_missingness",
+  "folds": {
+    "0": {
+      "train_validation_bearings": [
+        "K002",
+        "KA15",
+        "KI14"
+      ],
+      "test_bearings": [
+        "K001",
+        "KA16",
+        "KI16"
+      ],
+      "inputs_sha256": {
+        "manifest.json": "7bc07756d6024994e54288e90600a3cebdf8781f0c7d1cd066ef7316044411c0",
+        "train.npz": "3569b296354265ab12fc7b798e534a41ab35722b92de4260c906a519905762c3",
+        "validation.npz": "74ab3144fe11de1fef99fb124ecf556d51f396c5dbcb8e5fe0038758b7c05dc1",
+        "test.npz": "f76b13c3de44d04d70037dfa200defd6451e1ac49855973c450921996ab4590e"
+      }
+    },
+    "1": {
+      "train_validation_bearings": [
+        "K001",
+        "KA16",
+        "KI16"
+      ],
+      "test_bearings": [
+        "K002",
+        "KA15",
+        "KI14"
+      ],
+      "inputs_sha256": {
+        "manifest.json": "7f11e0801e3115b30b1387ab3adc7e4c87b338a262ae146117a4238abb7634cf",
+        "train.npz": "aa6f512297ac119f4403ee6bef3fef15d1847f619510459a4ce3ea319b46ab71",
+        "validation.npz": "b3aecd2ae2356fc29a429ddde3c4cec6080f7ec595d4e3b144563e124b3ba794",
+        "test.npz": "ec1769e367084157e20fb8387eafec1566e40ec5d937b32cb253f52f2853e613"
+      }
+    }
+  },
+  "missing_nominal_pct": [
+    10,
+    20,
+    40
+  ],
+  "mask_seeds": [
+    120201,
+    120202,
+    120203,
+    120204,
+    120205
+  ],
+  "model_seeds": [
+    1,
+    2,
+    3
+  ],
+  "mask_true_means": "missing",
+  "mask_mode": "one nonwrapping block or uniform points without replacement per window",
+  "normalization": "observed-only per-window min-max, then zero fill",
+  "training": {
+    "target_labels_per_class": 5,
+    "finetune_epochs": 40,
+    "backbone_lr": 0.001,
+    "classifier_lr": 0.01,
+    "pretrain_lr": 0.03,
+    "model_selection": "best clean validation accuracy, later epoch breaks ties"
+  },
+  "checkpoints_sha256": {
+    "1": "35e79992297fa885df1492b255db8ec306b556c88df42f753c88abe0de083bbf",
+    "2": "98c1f9a2ea39d4e86fda64073874966ace8c93ef1ffaf1dcb2ad9273a0a6efc9",
+    "3": "0d658a39427065b05f067520950cf6195cec4e10bd9bcfe4a1c720d606df1807"
+  },
+  "primary_metric": "macro_f1",
+  "pilot_decision": "persistent practical block penalty if block macro F1 is at least 3 percentage points below point-loss macro F1 on both splits at two or more rates",
+  "spectrum_baseline": "same eight-band relative energies and L1 nearest centroid as prior experiment"
+}

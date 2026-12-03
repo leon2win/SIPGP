@@ -1,0 +1,20 @@
+{
+  "test_bearings": {"K005": 0, "K006": 0, "KA01": 1, "KA07": 1, "KI01": 2, "KI05": 2},
+  "classes": ["healthy", "outer race fault", "inner race fault"],
+  "operating_condition": "N15_M07_F10",
+  "record_selection": "First three complete recordings of the fixed operating condition in official archive order, before computing any accuracy",
+  "channel": "vibration_1",
+  "windows": "First 100 disjoint windows of 1024 samples per recording, starting at index 0",
+  "support_sets": [0, 1],
+  "model_seeds": [1, 2, 3],
+  "mask_seeds": [120201, 120202, 120203, 120204, 120205],
+  "missing_points": {"clean": 0, "block_20": 205, "block_40": 410, "two_blocks_40": 410},
+  "unseen_layout": "Two nonoverlapping nonadjacent nonwrapping 205-point runs per window, matched across models and support sets",
+  "baseline": "Local original CoWS architecture with the fixed original projection, 60-epoch learning-rate-0.03 source checkpoints and identical gap-augmented target fine-tuning. At test time, observed-only min-max followed by linear interpolation and ordinary final average pooling.",
+  "proposed": "Identical checkpoints, fine-tuned weights and interpolated inputs as baseline. Replace final average with the existing weighted mean using per-output-bin observed fractions smoothed over five bins.",
+  "spectrum": "Existing eight-band fractional features of pair-count-normalized Hann-smoothed lag covariance and L1 nearest centroid. Fit only on the same 15 clean labeled support windows.",
+  "augmentation": "On each labeled support window only, one clean copy and two random single-run masks per gap rate (10% and 20%); 75 total windows. Existing clean observed-bearing validation and fixed 40 epoch schedule.",
+  "primary": "Paired macro-F1 percentage-point delta of fixed pooling versus augmented CoWS under a 40% single contiguous gap",
+  "secondary": "Macro-F1 and accuracy on all four scenarios; per-physical-bearing recall and recall difference; spectrum reference on all scenarios",
+  "aggregation": "Equal weight over support sets, model seeds where applicable, and missing masks per scenario. Physical bearings are the units for assessing replication. Seeds, masks and windows are dependent repetitions on those bearings."
+}
