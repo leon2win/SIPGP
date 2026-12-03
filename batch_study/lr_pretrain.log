@@ -1,0 +1,14 @@
+/Users/leonshang/Leon/PhD/PT/CoWS-official/Model/Attention.py:8: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.num_heads is odd
+  self.encoder = nn.TransformerEncoder(self.encoder_layer, num_layers=2)
+{"epochs": 60, "seed": 1, "method": "original", "lr": 0.03, "final_loss": 2.232852518558502, "checkpoint": "wave_60_1_original_lr0.03.pth"}
+{"epochs": 60, "seed": 1, "method": "original", "lr": 0.2, "final_loss": 3.0876018702983856, "checkpoint": "wave_60_1_original_lr0.2.pth"}
+{"epochs": 60, "seed": 1, "method": "individual", "lr": 0.03, "final_loss": 2.275908201932907, "checkpoint": "wave_60_1_individual_lr0.03.pth"}
+{"epochs": 60, "seed": 1, "method": "individual", "lr": 0.2, "final_loss": 2.3910524547100067, "checkpoint": "wave_60_1_individual_lr0.2.pth"}
+{"epochs": 60, "seed": 2, "method": "original", "lr": 0.03, "final_loss": 2.293644368648529, "checkpoint": "wave_60_2_original_lr0.03.pth"}
+{"epochs": 60, "seed": 2, "method": "original", "lr": 0.2, "final_loss": 3.2601881325244904, "checkpoint": "wave_60_2_original_lr0.2.pth"}
+{"epochs": 60, "seed": 2, "method": "individual", "lr": 0.03, "final_loss": 2.331049472093582, "checkpoint": "wave_60_2_individual_lr0.03.pth"}
+{"epochs": 60, "seed": 2, "method": "individual", "lr": 0.2, "final_loss": 2.420763373374939, "checkpoint": "wave_60_2_individual_lr0.2.pth"}
+{"epochs": 60, "seed": 3, "method": "original", "lr": 0.03, "final_loss": 2.2172035574913025, "checkpoint": "wave_60_3_original_lr0.03.pth"}
+{"epochs": 60, "seed": 3, "method": "original", "lr": 0.2, "final_loss": 3.2553293108940125, "checkpoint": "wave_60_3_original_lr0.2.pth"}
+{"epochs": 60, "seed": 3, "method": "individual", "lr": 0.03, "final_loss": 2.278461456298828, "checkpoint": "wave_60_3_individual_lr0.03.pth"}
+{"epochs": 60, "seed": 3, "method": "individual", "lr": 0.2, "final_loss": 2.4302792251110077, "checkpoint": "wave_60_3_individual_lr0.2.pth"}
