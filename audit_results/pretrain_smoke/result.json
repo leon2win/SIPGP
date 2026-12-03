@@ -1,0 +1,22 @@
+{
+  "device": "mps",
+  "seed": 42,
+  "batch_size": 32,
+  "samples": 260,
+  "batches_per_epoch": 8,
+  "epochs": [
+    {
+      "epoch": 1,
+      "loss": 3.4682993590831757,
+      "seconds": 1.6605553750123363,
+      "mps_driver_allocated_bytes": 699777024
+    },
+    {
+      "epoch": 2,
+      "loss": 3.4616613686084747,
+      "seconds": 1.000243499991484,
+      "mps_driver_allocated_bytes": 699777024
+    }
+  ],
+  "torch": "2.15.0"
+}
