@@ -1,0 +1,6 @@
+fold 0 model seed 1: 36 scores
+fold 0 model seed 2: 72 scores
+fold 0 model seed 3: 108 scores
+fold 1 model seed 1: 144 scores
+fold 1 model seed 2: 180 scores
+fold 1 model seed 3: 216 scores
