@@ -1,0 +1,65 @@
+[
+  {
+    "bearing": "K003",
+    "label": 0,
+    "record": "K003/N15_M07_F10_K003_18.mat",
+    "sha256": "090e119618085f691305b4bf4001f2d43cdd8e620ec450e2de5c27191fb14898",
+    "windows": 100
+  },
+  {
+    "bearing": "K003",
+    "label": 0,
+    "record": "K003/N15_M07_F10_K003_17.mat",
+    "sha256": "609ad979f50d1ea0226340037b25a358ca1dd562eb1fd55443837a2385d9cf80",
+    "windows": 100
+  },
+  {
+    "bearing": "K003",
+    "label": 0,
+    "record": "K003/N15_M07_F10_K003_7.mat",
+    "sha256": "2ef7fd409b53563f7b37d06ec95c60a108524d739d11516d93f370f4aa9cd602",
+    "windows": 100
+  },
+  {
+    "bearing": "KA04",
+    "label": 1,
+    "record": "KA04/N15_M07_F10_KA04_10.mat",
+    "sha256": "f08980bb636df4a470bd426e49ed7fb79520cd20621afdb54713485df8088699",
+    "windows": 100
+  },
+  {
+    "bearing": "KA04",
+    "label": 1,
+    "record": "KA04/N15_M07_F10_KA04_13.mat",
+    "sha256": "c1e12cfd000f0ef970ca0b1b7696d54f222872c6123695c0359a5a24c35da18f",
+    "windows": 100
+  },
+  {
+    "bearing": "KA04",
+    "label": 1,
+    "record": "KA04/N15_M07_F10_KA04_12.mat",
+    "sha256": "324360947f65b9902bbd28e069d7bb51eacc28d49a40d079ffcf7b229523963f",
+    "windows": 100
+  },
+  {
+    "bearing": "KI04",
+    "label": 2,
+    "record": "KI04/N15_M07_F10_KI04_13.mat",
+    "sha256": "e409cc4b9f01fa545b11b6eea0fdaacf61b57b0d35b909e7b620f63713538244",
+    "windows": 100
+  },
+  {
+    "bearing": "KI04",
+    "label": 2,
+    "record": "KI04/N15_M07_F10_KI04_20.mat",
+    "sha256": "596a324120e431cb25680792ace2c4f7e595877e3133f37f756609c4f3c7757b",
+    "windows": 100
+  },
+  {
+    "bearing": "KI04",
+    "label": 2,
+    "record": "KI04/N15_M07_F10_KI04_3.mat",
+    "sha256": "160e9630ad5c2d9c8378eed1ee5d596177d85d31aad1bbb3f396b8305aadb5bd",
+    "windows": 100
+  }
+]
