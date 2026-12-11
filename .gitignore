@@ -1,0 +1,12 @@
+# Local environments and generated artifacts
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.Rhistory
+missing_final_raw/
+fusion_new_raw/
+ottawa_raw/

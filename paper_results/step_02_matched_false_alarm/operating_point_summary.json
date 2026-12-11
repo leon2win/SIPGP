@@ -1,0 +1,42 @@
+{
+  "Paderborn": {
+    "A": {
+      "locked_recall_pct": 9.455555555555556,
+      "locked_fpr_pct": 11.983333333333336,
+      "matched_10pct_recall_pct": 8.005555555555556,
+      "matched_10pct_actual_fpr_pct": 10.0
+    },
+    "B": {
+      "locked_recall_pct": 9.07777777777778,
+      "locked_fpr_pct": 12.458333333333332,
+      "matched_10pct_recall_pct": 7.438888888888889,
+      "matched_10pct_actual_fpr_pct": 10.0
+    },
+    "B-A": {
+      "locked_recall_pct": -0.37777777777777644,
+      "locked_fpr_pct": 0.4749999999999961,
+      "matched_10pct_recall_pct": -0.5666666666666673,
+      "matched_10pct_actual_fpr_pct": 0.0
+    }
+  },
+  "Ottawa": {
+    "A": {
+      "locked_recall_pct": 9.599999999999998,
+      "locked_fpr_pct": 11.553333333333335,
+      "matched_10pct_recall_pct": 7.6,
+      "matched_10pct_actual_fpr_pct": 10.0
+    },
+    "B": {
+      "locked_recall_pct": 8.346666666666666,
+      "locked_fpr_pct": 11.873333333333331,
+      "matched_10pct_recall_pct": 6.280000000000001,
+      "matched_10pct_actual_fpr_pct": 10.0
+    },
+    "B-A": {
+      "locked_recall_pct": -1.253333333333332,
+      "locked_fpr_pct": 0.31999999999999673,
+      "matched_10pct_recall_pct": -1.3199999999999985,
+      "matched_10pct_actual_fpr_pct": 0.0
+    }
+  }
+}

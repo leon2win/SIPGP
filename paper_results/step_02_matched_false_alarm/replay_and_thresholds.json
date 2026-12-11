@@ -1,0 +1,1310 @@
+{
+  "runtime": {
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "device": "mps"
+  },
+  "target_fpr": 0.1,
+  "calibration_masks": [
+    131201,
+    131202,
+    131203,
+    131204,
+    131205
+  ],
+  "test_masks": [
+    120201,
+    120202,
+    120203,
+    120204,
+    120205
+  ],
+  "calibration": [
+    {
+      "support": 0,
+      "seed": 1,
+      "group": "A",
+      "threshold": 4.87098503112793,
+      "fpr": 0.1
+    },
+    {
+      "support": 0,
+      "seed": 1,
+      "group": "B",
+      "threshold": 4.847522497177124,
+      "fpr": 0.1
+    },
+    {
+      "support": 0,
+      "seed": 2,
+      "group": "A",
+      "threshold": -0.04103010892868042,
+      "fpr": 0.1
+    },
+    {
+      "support": 0,
+      "seed": 2,
+      "group": "B",
+      "threshold": 1.2345990166068077,
+      "fpr": 0.1
+    },
+    {
+      "support": 0,
+      "seed": 3,
+      "group": "A",
+      "threshold": 1.652873158454895,
+      "fpr": 0.1
+    },
+    {
+      "support": 0,
+      "seed": 3,
+      "group": "B",
+      "threshold": 1.4886837005615234,
+      "fpr": 0.1
+    },
+    {
+      "support": 1,
+      "seed": 1,
+      "group": "A",
+      "threshold": 1.2018566131591797,
+      "fpr": 0.1
+    },
+    {
+      "support": 1,
+      "seed": 1,
+      "group": "B",
+      "threshold": 2.1326881051063538,
+      "fpr": 0.1
+    },
+    {
+      "support": 1,
+      "seed": 2,
+      "group": "A",
+      "threshold": -0.5594709143042564,
+      "fpr": 0.1
+    },
+    {
+      "support": 1,
+      "seed": 2,
+      "group": "B",
+      "threshold": 0.03857486695051193,
+      "fpr": 0.1
+    },
+    {
+      "support": 1,
+      "seed": 3,
+      "group": "A",
+      "threshold": 3.081843137741089,
+      "fpr": 0.1
+    },
+    {
+      "support": 1,
+      "seed": 3,
+      "group": "B",
+      "threshold": 3.1077831983566284,
+      "fpr": 0.1
+    }
+  ],
+  "replay": [
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 1,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 1,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 2,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 2,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 0,
+      "seed": 3,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 0,
+      "seed": 3,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 1,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 1,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 2,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 2,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Paderborn",
+      "support": 1,
+      "seed": 3,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1800,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120201,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120201,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120202,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120202,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120203,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120203,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120204,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120204,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120205,
+      "group": "A",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    },
+    {
+      "cohort": "Ottawa",
+      "support": 1,
+      "seed": 3,
+      "mask": 120205,
+      "group": "B",
+      "windows": 1500,
+      "mismatches": 0,
+      "max_top2_margin_of_mismatch": 0.0
+    }
+  ]
+}

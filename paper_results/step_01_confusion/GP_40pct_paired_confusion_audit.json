@@ -1,0 +1,76 @@
+{
+  "Paderborn held-out": {
+    "physical_bearings": 6,
+    "windows": 1800,
+    "pairs": 30,
+    "mean_scores_pct": {
+      "A": {
+        "accuracy": 33.68333333333332,
+        "macro_f1": 30.077736742003502,
+        "inner_recall": 26.427777777777784,
+        "inner_false_alarm": 27.483333333333338
+      },
+      "B": {
+        "accuracy": 33.19444444444443,
+        "macro_f1": 31.263102202389298,
+        "inner_recall": 32.838888888888896,
+        "inner_false_alarm": 36.04722222222223
+      }
+    },
+    "inner_false_alarm_transitions": {
+      "Healthy": {
+        "into_inner": 2251,
+        "out_of_inner": 609,
+        "net": 1642,
+        "delta_within_class_pp": 9.12222222222223,
+        "contribution_to_overall_false_alarm_delta_pp": 4.561111111111111,
+        "net_share_pct": 53.25981187155368
+      },
+      "Outer race": {
+        "into_inner": 2033,
+        "out_of_inner": 592,
+        "net": 1441,
+        "delta_within_class_pp": 8.00555555555555,
+        "contribution_to_overall_false_alarm_delta_pp": 4.002777777777778,
+        "net_share_pct": 46.74018812844632
+      }
+    }
+  },
+  "Ottawa external": {
+    "physical_bearings": 15,
+    "windows": 1500,
+    "pairs": 30,
+    "mean_scores_pct": {
+      "A": {
+        "accuracy": 31.248888888888892,
+        "macro_f1": 27.25246741524867,
+        "inner_recall": 25.59333333333334,
+        "inner_false_alarm": 27.299999999999997
+      },
+      "B": {
+        "accuracy": 30.480000000000008,
+        "macro_f1": 26.732694100458005,
+        "inner_recall": 32.61333333333333,
+        "inner_false_alarm": 36.89
+      }
+    },
+    "inner_false_alarm_transitions": {
+      "Healthy": {
+        "into_inner": 2735,
+        "out_of_inner": 563,
+        "net": 2172,
+        "delta_within_class_pp": 14.479999999999979,
+        "contribution_to_overall_false_alarm_delta_pp": 7.24,
+        "net_share_pct": 75.49530761209593
+      },
+      "Outer race": {
+        "into_inner": 1330,
+        "out_of_inner": 625,
+        "net": 705,
+        "delta_within_class_pp": 4.699999999999996,
+        "contribution_to_overall_false_alarm_delta_pp": 2.35,
+        "net_share_pct": 24.50469238790407
+      }
+    }
+  }
+}

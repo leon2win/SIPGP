@@ -1,0 +1,55 @@
+cohort,group,true_class,predicted_class,value,unit
+Paderborn held-out,A,Healthy,Healthy,39.3555555556,percent
+Paderborn held-out,A,Healthy,Outer race,33.1500000000,percent
+Paderborn held-out,A,Healthy,Inner race,27.4944444444,percent
+Paderborn held-out,A,Outer race,Healthy,37.2611111111,percent
+Paderborn held-out,A,Outer race,Outer race,35.2666666667,percent
+Paderborn held-out,A,Outer race,Inner race,27.4722222222,percent
+Paderborn held-out,A,Inner race,Healthy,39.1277777778,percent
+Paderborn held-out,A,Inner race,Outer race,34.4444444444,percent
+Paderborn held-out,A,Inner race,Inner race,26.4277777778,percent
+Paderborn held-out,B,Healthy,Healthy,34.2722222222,percent
+Paderborn held-out,B,Healthy,Outer race,29.1111111111,percent
+Paderborn held-out,B,Healthy,Inner race,36.6166666667,percent
+Paderborn held-out,B,Outer race,Healthy,32.0500000000,percent
+Paderborn held-out,B,Outer race,Outer race,32.4722222222,percent
+Paderborn held-out,B,Outer race,Inner race,35.4777777778,percent
+Paderborn held-out,B,Inner race,Healthy,34.5333333333,percent
+Paderborn held-out,B,Inner race,Outer race,32.6277777778,percent
+Paderborn held-out,B,Inner race,Inner race,32.8388888889,percent
+Paderborn held-out,B-A,Healthy,Healthy,-5.0833333333,percentage points
+Paderborn held-out,B-A,Healthy,Outer race,-4.0388888889,percentage points
+Paderborn held-out,B-A,Healthy,Inner race,9.1222222222,percentage points
+Paderborn held-out,B-A,Outer race,Healthy,-5.2111111111,percentage points
+Paderborn held-out,B-A,Outer race,Outer race,-2.7944444444,percentage points
+Paderborn held-out,B-A,Outer race,Inner race,8.0055555556,percentage points
+Paderborn held-out,B-A,Inner race,Healthy,-4.5944444444,percentage points
+Paderborn held-out,B-A,Inner race,Outer race,-1.8166666667,percentage points
+Paderborn held-out,B-A,Inner race,Inner race,6.4111111111,percentage points
+Ottawa external,A,Healthy,Healthy,24.2133333333,percent
+Ottawa external,A,Healthy,Outer race,46.8266666667,percent
+Ottawa external,A,Healthy,Inner race,28.9600000000,percent
+Ottawa external,A,Outer race,Healthy,30.4200000000,percent
+Ottawa external,A,Outer race,Outer race,43.9400000000,percent
+Ottawa external,A,Outer race,Inner race,25.6400000000,percent
+Ottawa external,A,Inner race,Healthy,29.2333333333,percent
+Ottawa external,A,Inner race,Outer race,45.1733333333,percent
+Ottawa external,A,Inner race,Inner race,25.5933333333,percent
+Ottawa external,B,Healthy,Healthy,13.9866666667,percent
+Ottawa external,B,Healthy,Outer race,42.5733333333,percent
+Ottawa external,B,Healthy,Inner race,43.4400000000,percent
+Ottawa external,B,Outer race,Healthy,24.8200000000,percent
+Ottawa external,B,Outer race,Outer race,44.8400000000,percent
+Ottawa external,B,Outer race,Inner race,30.3400000000,percent
+Ottawa external,B,Inner race,Healthy,22.4000000000,percent
+Ottawa external,B,Inner race,Outer race,44.9866666667,percent
+Ottawa external,B,Inner race,Inner race,32.6133333333,percent
+Ottawa external,B-A,Healthy,Healthy,-10.2266666667,percentage points
+Ottawa external,B-A,Healthy,Outer race,-4.2533333333,percentage points
+Ottawa external,B-A,Healthy,Inner race,14.4800000000,percentage points
+Ottawa external,B-A,Outer race,Healthy,-5.6000000000,percentage points
+Ottawa external,B-A,Outer race,Outer race,0.9000000000,percentage points
+Ottawa external,B-A,Outer race,Inner race,4.7000000000,percentage points
+Ottawa external,B-A,Inner race,Healthy,-6.8333333333,percentage points
+Ottawa external,B-A,Inner race,Outer race,-0.1866666667,percentage points
+Ottawa external,B-A,Inner race,Inner race,7.0200000000,percentage points
